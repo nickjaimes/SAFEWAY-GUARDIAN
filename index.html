@@ -430,7 +430,7 @@
 
       /* ---------- SOS LIGHT ---------- */
       #sosLight{
-        display:none; position:fixed; inset:0; z-index:999;
+        display:none; position:fixed; top:0; right:0; bottom:0; left:0; inset:0; z-index:999;
         background:#000; color:#fff;
         align-items:center; justify-content:center; flex-direction:column; gap:14px;
         text-align:center; padding:24px; cursor:pointer;
@@ -557,7 +557,6 @@
         cursor:text;
       }
       .share-url:focus{ outline:3px solid var(--gold); outline-offset:2px; border-color:var(--gold); }
-
       /* ---------- ANALYTICS ---------- */
       .an-row{
         display:flex; align-items:center; justify-content:space-between; gap:14px;
@@ -673,7 +672,7 @@
         box-shadow: inset 0 -1px 0 rgba(0,0,0,.2), 0 2px 5px rgba(0,0,0,.3);
       }
       #voiceOverlay{
-        display:none; position:fixed; inset:0; z-index:1000;
+        display:none; position:fixed; top:0; right:0; bottom:0; left:0; inset:0; z-index:1000;
         background:rgba(9,9,11,.97);
         flex-direction:column; align-items:center; justify-content:center;
         gap:14px; text-align:center; padding:28px 20px;
@@ -708,7 +707,7 @@
 
       /* ---------- FULL-SCREEN SECTION OVERLAY ---------- */
       #overlay{
-        position:fixed; inset:0; z-index:900;
+        position:fixed; top:0; right:0; bottom:0; left:0; inset:0; z-index:900;
         background:var(--bg);
         display:none; flex-direction:column;
       }
@@ -3734,7 +3733,12 @@
             parts.push(t);
           }
           if(msg){ parts.push(msg); }
-          window.location.href = "mailto:safewayguardian@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(parts.join("\n\n"));
+          var a = document.createElement('a');
+          a.href = "mailto:safewayguardian@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(parts.join("\n\n"));
+          a.style.display = 'none';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
         });
       })();
     </script>
