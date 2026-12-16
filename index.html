@@ -838,7 +838,14 @@
         font-size:23px; font-weight:900; color:var(--gold-bright);
         margin:6px 0 0; line-height:1.4;
       }
-    </style>
+    
+      /* ——— The Opening Film (seated Dec 17, 2026, founder's order) ——— */
+      .guardian-film { text-align: center; padding: 6px 0 2px; }
+      .guardian-film-title { color: var(--gold, #f2b705); font-size: clamp(19px, 4.6vw, 27px); font-weight: 900; margin: 2px 0 10px; letter-spacing: .04em; }
+      .guardian-film-frame { width: 100%; max-width: 430px; margin: 0 auto; line-height: 0; }
+      .guardian-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border: 2px solid var(--gold, #f2b705); border-radius: 14px; background: #000; }
+      .guardian-film-note { color: var(--gold, #f2b705); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
+</style>
   </head>
   <body>
     <script>
@@ -906,6 +913,12 @@
 
     <!-- ================= ONE-SCREEN HOME ================= -->
     <main class="home" aria-label="SAFEWAY GUARDIAN home screen">
+      <section class="guardian-film" aria-label="The Opening Film / オープニングフィルム">
+        <h2 class="guardian-film-title" data-ja="🎬 オープニングフィルム ― SAFEWAY GUARDIANと出会う" data-es="🎬 LA PELÍCULA DE APERTURA — CONOCE A SAFEWAY GUARDIAN">🎬 THE OPENING FILM — MEET SAFEWAY GUARDIAN</h2>
+        <div class="guardian-film-frame"><video class="guardian-film-screen" controls playsinline preload="none" poster="assets/safeway-guardian-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/safeway-guardian-film.mp4"></video></div>
+        <p class="guardian-film-note" data-ja="タップで再生 ― 映画はお願いしたときだけ流れます。25秒。" data-es="Toca para reproducir: la película solo se transmite cuando la pides. 25 segundos.">Tap to play — the film streams only when you ask. 25 seconds.</p>
+      </section>
+
       <button type="button" class="voice-btn" id="voiceBtn" data-ja="🎤 音声コマンド" data-es="🎤 COMANDO DE VOZ">🎤 VOICE COMMAND</button>
       <div class="storm-banner" id="stormBannerHome" role="alert" data-ja="⚠️ 警報 — 東京で大雨・強風が予想されます。警戒してください。" data-es="⚠️ ALERTA DE TORMENTA — Se esperan lluvias fuertes y vientos intensos en Tokio. Mantente alerta.">⚠️ STORM WARNING — Heavy rain / strong wind expected in Tokyo. Stay alert.</div>
       <nav class="home-grid" aria-label="All safety features">
