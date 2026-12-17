@@ -944,8 +944,8 @@
       <!-- ================= FEEDBACK ================= -->
       <section class="feedback" aria-labelledby="fbTitle">
         <h2 class="fb-title" id="fbTitle" data-ja="💬 あなたの声 — フィードバック" data-es="💬 Tu voz — Comentarios">💬 Your Voice — Feedback</h2>
-        <p class="fb-invite" data-ja="SAFEWAY GUARDIANは、使う皆さんの声で育ちます。すべてのメッセージは創設者ニック・サンティアゴが読みます。" data-es="SAFEWAY GUARDIAN crece con las voces de quienes lo usan. Cada mensaje lo lee el fundador, Nick Santiago.">SAFEWAY GUARDIAN grows by the voices of the people who use it. Every message is read by the founder, Nick Santiago.</p>
-        <p class="fb-label" id="fbStarLabel" data-ja="星をタップして評価してください" data-es="Toca una estrella para calificar">Tap a star to rate</p>
+        <p class="fb-invite" data-ja="SAFEWAY GUARDIANは、頼りにしてくださる皆さまの声によって育まれます。すべてのメッセージは、創設者ニック・サンティアゴ自身が拝読します。" data-es="SAFEWAY GUARDIAN crece gracias a las voces de quienes confían en él. Cada mensaje lo lee personalmente su fundador, Nick Santiago.">SAFEWAY GUARDIAN grows through the voices of those who rely on it. Every message is read personally by its founder, Nick Santiago.</p>
+        <p class="fb-label" id="fbStarLabel" data-ja="星をタップして、評価をお聞かせください" data-es="Toca una estrella para compartir tu calificación">Tap a star to share your rating</p>
         <div class="fb-stars" role="group" aria-labelledby="fbStarLabel">
           <button type="button" class="fb-star" data-star="1" aria-label="1 star / 星1つ / 1 estrella">★</button>
           <button type="button" class="fb-star" data-star="2" aria-label="2 stars / 星2つ / 2 estrellas">★</button>
@@ -961,8 +961,8 @@
         </div>
         <textarea class="fb-message" id="fbMessage" rows="5" placeholder="Write your message here…" data-ja-ph="ここにメッセージを書いてください…" data-es-ph="Escribe tu mensaje aquí…"></textarea>
         <button type="button" class="fb-send" id="fbSend" data-ja="📩 フィードバックを送る" data-es="📩 ENVIAR COMENTARIOS">📩 SEND FEEDBACK</button>
-        <p class="fb-honest" data-ja="ボタンはメールアプリを開きます — 送信はメールアプリで押すまで行われません。" data-es="El botón abre tu aplicación de correo: no se envía nada hasta que pulses enviar allí.">The button opens your mail app — nothing is sent until you press send there.</p>
-        <p class="fb-direct" data-ja="または直接こちらへ：safewayguardian@gmail.com" data-es="O escríbenos directamente: safewayguardian@gmail.com">Or write to us directly: safewayguardian@gmail.com</p>
+        <p class="fb-honest" data-ja="ボタンはメールアプリを開きます — 送信は、メールアプリで送信を押すまで行われません。" data-es="El botón abre tu aplicación de correo: no se envía nada hasta que pulses enviar allí, con calma.">The button opens your mail app — nothing is sent until you press send there, in your own time.</p>
+        <p class="fb-direct" data-ja="または、直接こちらへお寄せください：safewayguardian@gmail.com" data-es="O escríbenos directamente a: safewayguardian@gmail.com">Or write to us directly at: safewayguardian@gmail.com</p>
       </section>
     </main>
 
@@ -978,9 +978,9 @@
     <!-- ================= VOICE COMMAND — LISTENING OVERLAY ================= -->
     <div id="voiceOverlay" role="dialog" aria-modal="true" aria-hidden="true">
       <div class="voice-mic" id="voiceMic" aria-hidden="true">🎤</div>
-      <p class="voice-status" id="voiceStatus" data-ja="聞き取り中… コマンドを話してください" data-es="Escuchando… di un comando">Listening… say a command</p>
+      <p class="voice-status" id="voiceStatus" data-ja="聞き取り中… コマンドをお話しください" data-es="Escuchando… di un comando, por favor">Listening… please say a command</p>
       <p class="voice-heard" id="voiceHeard" role="status"></p>
-      <p class="voice-ex-label" data-ja="たとえば、こう話してください" data-es="DI COSAS COMO:">SAY THINGS LIKE:</p>
+      <p class="voice-ex-label" data-ja="たとえば、このようにお話しください" data-es="PUEDES DECIR COSAS COMO:">YOU MAY SAY THINGS LIKE:</p>
       <p class="voice-examples" data-ja="SOS · 避難 · 天気 · 病院 · コンビニ · ガソリンスタンド · 薬局 · チェックリスト · 無事です" data-es="SOS · EVACUACIÓN · CLIMA · HOSPITAL · TIENDA · GASOLINERA · FARMACIA · LISTA · ESTOY A SALVO">SOS · EVACUATION · WEATHER · HOSPITAL · CONVENIENCE STORE · GAS STATION · PHARMACY · CHECKLIST · I'M SAFE</p>
       <a class="btn btn-gold voice-maplink" id="voiceMapLink" href="#" target="_blank" rel="noopener" data-ja="🗺️ Googleマップを開く" data-es="🗺️ ABRIR GOOGLE MAPS">🗺️ OPEN GOOGLE MAPS</a>
       <button type="button" class="btn btn-gold voice-again" id="voiceAgain" data-ja="🎤 もう一度" data-es="🎤 INTENTAR DE NUEVO">🎤 TRY AGAIN</button>
@@ -1015,7 +1015,7 @@
           <button type="button" class="hbtn hbtn-gohome" data-target="gohome" data-title="🏠 GO HOME" data-title-ja="🏠 帰宅 — 家に帰る" data-title-es="🏠 IR A CASA"><span class="tile-ic" aria-hidden="true">🏠</span><span class="tile-lb" data-ja="帰宅" data-es="IR A CASA">GO HOME</span></button>
           <button type="button" class="hbtn tile c-teal" data-target="explore" data-title="🧭 EXPLORE NEAR ME" data-title-ja="🧭 近くを探索" data-title-es="🧭 EXPLORAR CERCA DE MÍ" style="grid-column:1 / -1;"><span class="tile-ic" aria-hidden="true">🧭</span><span class="tile-lb" data-ja="近くを探索" data-es="EXPLORAR CERCA">EXPLORE NEAR ME</span></button>
         </div>
-        <p class="honest-line" data-ja-html="すべてのボタンでGoogleマップが<b>すぐに</b>開きます — 現在地からの案内が始まります。待つ必要も、このページでの位置情報の許可も不要です。" data-es-html="Todos los botones abren Google Maps <b>enseguida</b> — las indicaciones parten desde donde estás. Sin esperas y sin permiso de ubicación en esta página.">Every button opens Google Maps <b>right away</b> — directions start from where you are standing. No waiting, no location permission needed on this page.</p>
+        <p class="honest-line" data-ja-html="すべてのボタンでGoogleマップが<b>すぐに</b>開きます — 案内は、あなたが立っているその場所から始まります。お待ちいただく必要はなく、このページでの位置情報の許可も不要です。" data-es-html="Todos los botones abren Google Maps <b>de inmediato</b> — con indicaciones que parten exactamente desde donde estás. Sin esperas y sin necesidad de permiso de ubicación en esta página.">Every button opens Google Maps <b>immediately</b> — with directions beginning from exactly where you stand. There is no waiting, and no location permission is required on this page.</p>
       </section>
 
       <!-- ================= ROOM: LIVE INFO ================= -->
@@ -1049,7 +1049,7 @@
           <h3 style="margin:0 0 10px;font-size:26px;font-weight:900;" data-ja="🧭 どこかへ行く — A地点からB地点へ" data-es="🧭 IR A ALGÚN LUGAR — PUNTO A A PUNTO B">🧭 GO SOMEWHERE — POINT A TO POINT B</h3>
           <div class="form-row">
             <label for="goAbFrom" style="font-size:20px;font-weight:900;" data-ja="出発地" data-es="DESDE">FROM</label>
-            <input type="text" id="goAbFrom" placeholder="Leave empty = my location now" data-ja-ph="空欄なら現在地" data-es-ph="Vacío = mi ubicación actual" autocomplete="off" />
+            <input type="text" id="goAbFrom" placeholder="Leave empty for my location now" data-ja-ph="空欄の場合は現在地" data-es-ph="Vacío para mi ubicación actual" autocomplete="off" />
             <label for="goAbTo" style="font-size:20px;font-weight:900;" data-ja="目的地" data-es="HASTA">TO</label>
             <input type="text" id="goAbTo" placeholder="Place name or address" data-ja-ph="場所の名前や住所" data-es-ph="Nombre del lugar o dirección" autocomplete="off" />
           </div>
@@ -1061,7 +1061,7 @@
           </div>
           <button type="button" class="btn btn-gold" id="goAbGo" data-ja="🧭 行く" data-es="🧭 IR">🧭 GO</button>
           <p class="status-line" id="goAbStatus" role="status"></p>
-          <p class="honest-line" style="margin-bottom:2px;" data-ja="Googleマップは最速のルートを最初に表示します。他のルートも選べます。" data-es="Google Maps muestra primero la ruta más rápida, con otras rutas para elegir.">Google Maps shows the fastest route first, with other routes to choose from.</p>
+          <p class="honest-line" style="margin-bottom:2px;" data-ja="Googleマップは最速のルートを最初に表示します。他のルートもお選びいただけます。" data-es="Google Maps presenta primero la ruta más rápida, con otras rutas entre las que elegir.">Google Maps presents the fastest route first, with further routes to choose from.</p>
         </div>
         <script>
           (function(){
@@ -1093,7 +1093,7 @@
               try{ document.dispatchEvent(new CustomEvent('sg-count', { detail:'gonav' })); }catch(e){}
               var to = toInput.value.trim();
               if(!to){
-                status.textContent = sgT('Please type a destination first.', 'まず目的地を入力してください。', 'Primero escribe un destino, por favor.');
+                status.textContent = sgT('Please enter a destination first.', 'まず目的地をご入力ください。', 'Primero escribe un destino, por favor.');
                 toInput.focus();
                 return;
               }
@@ -1118,12 +1118,12 @@
           })();
         </script>
 
-        <p class="honest-line" style="margin:0 2px 16px;" data-ja="Googleマップが進みながら道順を読み上げます。" data-es="Google Maps te dictará las indicaciones mientras avanzas.">Google Maps will speak the directions as you go.</p>
+        <p class="honest-line" style="margin:0 2px 16px;" data-ja="進むにつれて、Googleマップが道順を音声で読み上げます。" data-es="A medida que avances, Google Maps te dictará cada indicación en voz alta.">As you travel, Google Maps will speak each direction aloud.</p>
 
         <div class="card" id="navHomeCard">
           <h3 style="margin:0 0 10px;font-size:26px;font-weight:900;" data-ja="🏠 家へのナビ" data-es="🏠 NAVEGAR A CASA">🏠 NAVIGATE HOME</h3>
           <p id="navGhSaved" style="display:none;margin:0 0 14px;font-size:21px;font-weight:800;color:var(--gold-bright);"></p>
-          <p id="navGhPrompt" style="margin:0 0 14px;font-size:21px;font-weight:700;color:var(--muted);" data-ja="まず下に自宅の住所を保存してください — 家への3つの道順ボタンがここに表示されます。（GO HOMEと同じ保存済みの自宅を使います）" data-es="Primero guarda abajo la dirección de tu casa — luego aparecerán aquí los tres botones de ruta a casa. (Usa la misma casa guardada que IR A CASA.)">Save your home address below first — then the three route buttons home appear here. (Uses the same saved home as GO HOME.)</p>
+          <p id="navGhPrompt" style="margin:0 0 14px;font-size:21px;font-weight:700;color:var(--muted);" data-ja="まず下に自宅の住所を保存してください — 家への3つの道順ボタンが、ここに表示されます。（GO HOMEと同じ保存済みの自宅を使います）" data-es="Primero guarda abajo la dirección de tu casa — luego aparecerán aquí los tres botones de ruta a casa. (Usan la misma casa guardada que IR A CASA.)">Please save your home address below first — the three route buttons home will then appear here. (They use the same saved home as GO HOME.)</p>
           <div class="link-list" id="navModes" style="display:none;margin-bottom:14px;">
             <a class="btn btn-gold" id="navModeWalk" href="#" target="_blank" rel="noopener" data-ja="🚶 徒歩" data-es="🚶 A PIE">🚶 WALKING</a>
             <a class="btn" id="navModeDrive" href="#" target="_blank" rel="noopener" data-ja="🚗 車" data-es="🚗 EN COCHE">🚗 DRIVING</a>
@@ -1135,7 +1135,7 @@
           <button type="button" class="btn btn-gold" id="navGhSave" data-ja="💾 自宅の住所を保存" data-es="💾 GUARDAR DIRECCIÓN DE CASA">💾 SAVE HOME ADDRESS</button>
           <div style="height:12px"></div>
           <button type="button" class="btn-reset" id="navGhClear" style="display:none;" data-ja="🗑 保存した自宅を削除" data-es="🗑 BORRAR CASA GUARDADA">🗑 CLEAR SAVED HOME</button>
-          <p class="form-note" style="margin:14px 0 0;" data-ja="自宅の住所はこのスマホにのみ保存されます。" data-es="La dirección de tu casa se guarda solo en este teléfono.">Your home address is saved on this phone only.</p>
+          <p class="form-note" style="margin:14px 0 0;" data-ja="自宅の住所はこのスマホにのみ保存されます — 他の場所に送られることはありません。" data-es="La dirección de tu casa se guarda solo en este teléfono — en ningún otro lugar.">Your home address is kept on this phone only — nowhere else.</p>
           <p class="status-line" id="navGhStatus" role="status"></p>
         </div>
 
@@ -1150,7 +1150,7 @@
 
         <div class="card" style="margin-top:16px;">
           <h3 style="margin:0 0 10px;font-size:26px;font-weight:900;" data-ja="🚃 電車が止まったら" data-es="🚃 SI LOS TRENES SE DETIENEN">🚃 IF TRAINS STOP</h3>
-          <p class="honest-line" style="font-size:21px;margin:0 0 14px;" data-ja="2011年、ニックは帰宅のために7時間歩きました。このボタンは、あなたがそうならないためのものです。" data-es="En 2011, Nick caminó 7 horas para llegar a casa. Este botón es para que tú no tengas que hacerlo.">In 2011, Nick walked 7 hours to get home. This button is so you don't have to.</p>
+          <p class="honest-line" style="font-size:21px;margin:0 0 14px;" data-ja="2011年、ニックは帰宅のために7時間歩きました。このボタンは、あなたが同じ思いをしないためのものです。" data-es="En 2011, Nick caminó 7 horas para llegar a casa. Este botón existe para que tú nunca tengas que hacerlo.">In 2011, Nick walked 7 hours to reach home. This button exists so that you never have to.</p>
           <div class="link-list">
             <a class="btn btn-gold" id="navWalkHome" href="#" target="_blank" rel="noopener" data-ja="🚶 歩いて帰る" data-es="🚶 CAMINAR A CASA">🚶 WALK HOME</a>
             <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%83%90%E3%82%B9%E5%81%9C&amp;travelmode=walking" target="_blank" rel="noopener" data-ja="🚌 バス停へ" data-es="🚌 PARADA DE AUTOBÚS">🚌 BUS STOP</a>
@@ -1238,11 +1238,11 @@
           document.getElementById('navGhSave').addEventListener('click', function(){
             var v = input.value.trim();
             if(!v){
-              status.textContent = sgT('Please type your home address first.', 'まず自宅の住所を入力してください。', 'Primero escribe la dirección de tu casa.');
+              status.textContent = sgT('Please enter your home address first.', 'まず自宅の住所をご入力ください。', 'Primero escribe la dirección de tu casa, por favor.');
               return;
             }
             store(v);
-            status.textContent = sgT('✅ Home saved. The NAVIGATE HOME buttons are ready.', '✅ 自宅を保存しました。家へのナビボタンの準備ができました。', '✅ Casa guardada. Los botones para navegar a casa están listos.');
+            status.textContent = sgT('✅ Home saved. The NAVIGATE HOME buttons are now ready.', '✅ 自宅を保存しました。家へのナビボタンの準備が整いました。', '✅ Casa guardada. Los botones para navegar a casa ya están listos.');
             render();
             syncGoHome();
           });
@@ -1255,7 +1255,7 @@
           walkHome.addEventListener('click', function(ev){
             if(!load()){
               ev.preventDefault();
-              status.textContent = sgT('Save your home address first — then WALK HOME is ready.', 'まず自宅の住所を保存してください — すると「歩いて帰る」の準備ができます。', 'Primero guarda la dirección de tu casa — luego CAMINAR A CASA estará listo.');
+              status.textContent = sgT('Please save your home address first — then WALK HOME will be ready.', 'まず自宅の住所を保存してください — すると「歩いて帰る」の準備が整います。', 'Primero guarda la dirección de tu casa — luego CAMINAR A CASA estará listo para ti.');
               var card = document.getElementById('navHomeCard');
               if(card) card.scrollIntoView({ block:'start', behavior:'smooth' });
             }
@@ -1304,7 +1304,7 @@
           <div class="wx-days" id="wxDays">
             <div class="wx-day"><span class="d">Loading…</span></div>
           </div>
-          <p class="wx-updated" id="wxCredit" data-ja="ライブデータ：Open-Meteo（東京中心部）。ページを開いている間、15分ごとに更新されます。" data-es="Datos en vivo: Open-Meteo, centro de Tokio. Se actualiza cada 15 minutos mientras esta página está abierta.">Live data: Open-Meteo, central Tokyo. Refreshes every 15 minutes while this page is open.</p>
+          <p class="wx-updated" id="wxCredit" data-ja="ライブデータ提供：Open-Meteo（東京中心部）。ページを開いている間、15分ごとに更新されます。" data-es="Datos en vivo proporcionados por Open-Meteo, centro de Tokio. Se actualiza cada 15 minutos mientras esta página está abierta.">Live data provided by Open-Meteo, central Tokyo. It refreshes every 15 minutes while this page is open.</p>
         </div>
       </section>
       <script>
@@ -1331,8 +1331,8 @@
               : sgT('🌦️ LIVE WEATHER — TOKYO AREA', '🌦️ リアルタイム天気 — 東京エリア', '🌦️ CLIMA EN VIVO — ZONA DE TOKIO'); }
             var creditEl = document.getElementById('wxCredit');
             if(creditEl){ creditEl.textContent = located
-              ? sgT('Live data: Open-Meteo, your area. Refreshes every 15 minutes while this page is open.', 'ライブデータ：Open-Meteo（あなたの地域）。ページを開いている間、15分ごとに更新されます。', 'Datos en vivo: Open-Meteo, tu zona. Se actualiza cada 15 minutos mientras esta página está abierta.')
-              : sgT('Live data: Open-Meteo, central Tokyo. Refreshes every 15 minutes while this page is open.', 'ライブデータ：Open-Meteo（東京中心部）。ページを開いている間、15分ごとに更新されます。', 'Datos en vivo: Open-Meteo, centro de Tokio. Se actualiza cada 15 minutos mientras esta página está abierta.'); }
+              ? sgT('Live data provided by Open-Meteo, your area. It refreshes every 15 minutes while this page is open.', 'ライブデータ提供：Open-Meteo（あなたの地域）。ページを開いている間、15分ごとに更新されます。', 'Datos en vivo proporcionados por Open-Meteo, tu zona. Se actualiza cada 15 minutos mientras esta página está abierta.')
+              : sgT('Live data provided by Open-Meteo, central Tokyo. It refreshes every 15 minutes while this page is open.', 'ライブデータ提供：Open-Meteo（東京中心部）。ページを開いている間、15分ごとに更新されます。', 'Datos en vivo proporcionados por Open-Meteo, centro de Tokio. Se actualiza cada 15 minutos mientras esta página está abierta.'); }
           }
           function cond(code){
             if(code===0) return ['☀️','Clear sky'];
@@ -1407,7 +1407,7 @@
               document.getElementById('wxUpdated').textContent = sgT('Last updated ' + ts + (tzAb ? ' ' + tzAb : ''), '最終更新 ' + ts + (tzAb ? '（' + tzAb + '）' : ''), 'Última actualización ' + ts + (tzAb ? ' ' + tzAb : ''));
             }).catch(function(){
               document.getElementById('wxCond').textContent = sgT('Weather signal unavailable', '天気情報を取得できません', 'Señal del clima no disponible');
-              document.getElementById('wxUpdated').textContent = sgT('Could not load live weather. It will retry automatically.', '天気情報を読み込めませんでした。自動で再試行します。', 'No se pudo cargar el clima en vivo. Se reintentará automáticamente.');
+              document.getElementById('wxUpdated').textContent = sgT('Live weather could not be loaded. It will retry automatically.', '天気情報を読み込めませんでした。自動で再試行いたします。', 'El clima en vivo no se pudo cargar. Se reintentará automáticamente.');
             });
           }
           load(); setInterval(load, 15*60*1000);
@@ -1420,7 +1420,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="liveTitle"><span class="live-dot" aria-hidden="true"></span><span data-ja="🔴 災害情報（リアルタイム）" data-es="🔴 DETALLES DE DESASTRES EN TIEMPO REAL">🔴 REALTIME DISASTER DETAILS</span></h2>
           <div class="sec-rule red"></div>
-          <p class="sec-sub" data-ja="公式・信頼できる情報源からのライブ配信です。ページを開いている間、5分ごとに更新されます。" data-es="Transmisiones públicas en vivo de fuentes oficiales y confiables. Se actualiza cada 5 minutos mientras esta página está abierta.">Live public feeds from official and trusted sources. Refreshes every 5 minutes while this page is open.</p>
+          <p class="sec-sub" data-ja="公式かつ信頼できる公開情報源からのライブ配信です。ページを開いている間、5分ごとに更新されます。" data-es="Transmisiones en vivo procedentes de fuentes públicas oficiales y confiables, actualizadas cada 5 minutos mientras esta página está abierta.">Live feeds drawn from official and trusted public sources, refreshed every 5 minutes while this page is open.</p>
         </div>
 
         <div class="live-fail" id="liveFail" role="alert" data-ja="⚠️ ライブフィードを現在取得できません — 下の公式情報源をご確認ください。" data-es="⚠️ Transmisión en vivo no disponible ahora — consulta las fuentes oficiales abajo.">⚠️ Live feed unavailable right now — please check the official sources below.</div>
@@ -1445,7 +1445,7 @@
             <a class="btn btn-gold" href="https://www3.nhk.or.jp/nhkworld/en/news/" target="_blank" rel="noopener" data-ja="NHKワールド — 災害情報 ↗" data-es="NHK WORLD — DESASTRES ↗">NHK WORLD — DISASTER ↗</a>
             <a class="btn btn-gold" href="https://www.jma.go.jp/bosai/map.html" target="_blank" rel="noopener" data-ja="気象庁 — 警報マップ ↗" data-es="JMA — MAPA DE ALERTAS ↗">JMA WARNINGS MAP ↗</a>
           </div>
-          <p class="src-credit" data-ja="情報源：P2P地震情報（気象庁データ）· USGS · 気象庁。本ページは公開フィードの要約です — 必ず公式発表に従ってください。" data-es="Fuentes: P2P Earthquake (datos de JMA) · USGS · Agencia Meteorológica de Japón. Esta página resume transmisiones públicas — sigue siempre los anuncios oficiales.">Sources: P2P Earthquake (JMA data) · USGS · Japan Meteorological Agency. This page summarises public feeds — always follow official announcements.</p>
+          <p class="src-credit" data-ja="情報源：P2P地震情報（気象庁データ）· USGS · 気象庁。本ページは公開フィードの要約です — 必ず公式発表に従ってください。" data-es="Fuentes: P2P Earthquake (datos de JMA) · USGS · Agencia Meteorológica de Japón. Esta página resume transmisiones públicas — sigue siempre los anuncios oficiales, por favor.">Sources: P2P Earthquake (JMA data) · USGS · Japan Meteorological Agency. This page summarises public feeds — please always follow official announcements.</p>
         </div>
       </section>
       <script>
@@ -1813,7 +1813,7 @@
               html = '<div class="tc-quiet tc-home-quiet"><p class="tc-home-title">' + sgT('🌊 TSUNAMI COUNTDOWN', '🌊 津波カウントダウン', '🌊 CUENTA ATRÁS DE TSUNAMI') + '</p><p class="tc-home-line">' + sgT('Checking the official JMA tsunami bulletins…', '気象庁の公式津波情報を確認しています…', 'Comprobando los boletines oficiales de tsunami de JMA…') + '</p></div>';
             } else if(st.mode === 'quiet'){
               html = '<div class="tc-quiet tc-home-quiet"><p class="tc-home-title">' + sgT('🌊 TSUNAMI COUNTDOWN', '🌊 津波カウントダウン', '🌊 CUENTA ATRÁS DE TSUNAMI') + '</p>'
-                + '<p class="tc-home-line">' + sgT('No official tsunami warning at this time — JMA has no warning or advisory for Tokyo Bay (Inner Bay) or Sagami Bay & Miura Peninsula right now.', '現在、公式の津波警報は出ていません — 東京湾内湾と相模湾・三浦半島に、気象庁の津波警報・注意報は出ていません。', 'No hay alerta oficial de tsunami en este momento — JMA no tiene alerta ni aviso para la Bahía de Tokio (Interior) ni la Bahía de Sagami y Península de Miura.') + '</p>'
+                + '<p class="tc-home-line">' + sgT('No official tsunami warning is in effect at this time — JMA has no warning or advisory for Tokyo Bay (Inner Bay) or Sagami Bay & Miura Peninsula right now.', '現在、公式の津波警報は発令されていません — 東京湾内湾と相模湾・三浦半島に、気象庁の津波警報・注意報は出ていません。', 'No hay ninguna alerta oficial de tsunami en vigor en este momento — JMA no tiene alerta ni aviso para la Bahía de Tokio (Interior) ni la Bahía de Sagami y Península de Miura.') + '</p>'
                 + '<div class="tc-checked">' + sgT('Last checked ', '最終確認 ', 'Última comprobación ') + fmtClockJST(lastChecked) + ' · ' + sgT('Source: JMA official XML feed (data.jma.go.jp)', '情報源：気象庁公式XMLフィード（data.jma.go.jp）', 'Fuente: transmisión XML oficial de JMA (data.jma.go.jp)') + '</div>'
                 + previewBtnHtml() + '</div>';
             } else if(st.mode === 'error'){
@@ -2028,13 +2028,13 @@
         <div class="sec-head">
           <h2 class="sec-title" id="evacTitle" data-ja="🗺️ 避難所を探す" data-es="🗺️ BUSCAR EVACUACIÓN">🗺️ EVACUATION FINDER</h2>
           <div class="sec-rule red"></div>
-          <p class="sec-sub" data-ja="ワンタップで、最寄りの避難所まで地図が案内します。" data-es="Un toque. El mapa te guía hasta la zona de evacuación oficial más cercana (避難所).">One tap. The map walks you to the nearest official evacuation area (避難所).</p>
+          <p class="sec-sub" data-ja="ワンタップで、地図が最寄りの公式避難所までご案内します。" data-es="Con un solo toque, el mapa te guía hasta la zona de evacuación oficial más cercana (避難所).">With a single tap, the map guides you to the nearest official evacuation area (避難所).</p>
         </div>
 
         <button type="button" class="btn btn-gold listen-btn" id="listenEvac" data-ja="🔊 聞く" data-es="🔊 ESCUCHAR">🔊 LISTEN</button>
 
         <a class="btn btn-red evac-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E9%81%BF%E9%9B%A3%E6%89%80" target="_blank" rel="noopener" data-ja-html="🆘 最寄りの<br />避難所を探す" data-es-html="🆘 BUSCAR LA ZONA DE<br />EVACUACIÓN MÁS CERCANA">🆘 FIND NEAREST<br />EVACUATION AREA</a>
-        <p class="honest-line" data-ja="Googleマップがすぐに開きます — 現在地からの案内が始まります。このページが位置情報を取得するのを待つ必要はありません。" data-es="Google Maps se abre enseguida — las indicaciones parten desde donde estás ahora. Sin esperar a que esta página encuentre tu ubicación.">Opens Google Maps right away — directions start from where you are now. No waiting for this page to find your location.</p>
+        <p class="honest-line" data-ja="Googleマップがすぐに開きます — 現在地からの案内が始まります。このページが位置情報を取得するのをお待ちいただく必要はありません。" data-es="Google Maps se abre enseguida — con indicaciones que parten desde donde estás ahora, sin esperar a que esta página encuentre tu ubicación.">Google Maps opens right away — with directions starting from where you are now, and no waiting for this page to find your location.</p>
 
         <p class="danger-line" data-ja="⚠️ 身の危険を感じたら、地図を待たずに、まず高台や開けた場所へ移動してください。" data-es="⚠️ Si estás en peligro inmediato, no esperes el mapa — ve primero a un lugar alto o a un espacio abierto.">⚠️ In immediate danger, do not wait for the map — move to high ground or open space first.</p>
 
@@ -2052,12 +2052,12 @@
         <div class="sec-head">
           <h2 class="sec-title" id="faTitle" data-ja="➕ 応急手当" data-es="➕ PRIMEROS AUXILIOS">➕ FIRST AID</h2>
           <div class="sec-rule red"></div>
-          <p class="sec-sub" data-ja="起きたことをタップ — または下の欄に入力してください。救急車が来るまでの数分間のための、大きな文字の落ち着いた手順です。" data-es="Toca lo que pasó — o escríbelo en el cuadro de abajo. Pasos grandes y tranquilos para los minutos antes de que llegue la ambulancia.">Tap what happened — or type it in the box below. Big, calm steps for the minutes before the ambulance arrives.</p>
+          <p class="sec-sub" data-ja="起きたことをタップ — または下の欄にご入力ください。救急車が到着するまでの数分間のための、大きな文字による、落ち着いた分かりやすい手順です。" data-es="Toca lo que ha pasado — o descríbelo en el cuadro de abajo. Pasos serenos y claros, en letra grande, para los minutos previos a la llegada de la ambulancia.">Tap what has happened — or describe it in the box below. Calm, clear steps, set in large print, for the minutes before the ambulance arrives.</p>
         </div>
 
-        <p class="fa-note" data-ja="この手順は日本赤十字社の応急手当ガイダンスに基づいています。専門家が到着するまでの助けであり、専門家の代わりにはなりません。" data-es="Estos pasos siguen la guía de primeros auxilios de la Cruz Roja Japonesa. Ayudan hasta que lleguen los profesionales — no los reemplazan.">These steps follow Japanese Red Cross first-aid guidance. They help until professionals arrive — they do not replace them.</p>
+        <p class="fa-note" data-ja="この手順は日本赤十字社の応急手当ガイダンスに基づいています。専門家が到着するまでの支えとなるものであり、専門家の代わりになるものではありません。" data-es="Estos pasos siguen la guía de primeros auxilios de la Sociedad de la Cruz Roja Japonesa. Están ofrecidos para ayudar hasta que lleguen los profesionales — no ocupan su lugar.">These steps follow the first-aid guidance of the Japanese Red Cross Society. They are offered to help until professionals arrive — they do not take their place.</p>
 
-        <input type="search" class="fa-search" id="faSearch" placeholder="Type what happened…" data-ja-ph="何が起きたか入力…" data-es-ph="Escribe qué pasó…" autocomplete="off" aria-label="Type what happened" />
+        <input type="search" class="fa-search" id="faSearch" placeholder="Describe what happened…" data-ja-ph="何が起きたかご入力ください…" data-es-ph="Describe qué pasó…" autocomplete="off" aria-label="Type what happened" />
         <p class="status-line" id="faStatus" role="status"></p>
 
         <div class="grid2" id="faTiles">
@@ -2272,7 +2272,7 @@
               status.textContent = '';
               openGuide(m[0]);
             } else if(m.length > 1){
-              status.textContent = sgT('Tap a highlighted guide below.', '下の光っているガイドをタップしてください。', 'Toca una guía destacada abajo.');
+              status.textContent = sgT('Please tap one of the highlighted guides below.', '下の光っているガイドのいずれかをタップしてください。', 'Toca una de las guías destacadas abajo, por favor.');
             } else {
               status.textContent = sgT('No matching guide. If it is serious, call 119.', '一致するガイドがありません。深刻な場合は119番に電話してください。', 'Ninguna guía coincide. Si es grave, llama al 119.');
             }
@@ -2350,23 +2350,23 @@
         <div class="sec-head">
           <h2 class="sec-title" id="satTitle" data-ja="🛰️ 電波なし？ — 衛星リンク" data-es="🛰️ ¿SIN SEÑAL? — ENLACE POR SATÉLITE">🛰️ NO SIGNAL? — SATELLITE LINK</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="アンテナが倒れ、ケーブルが切れても、空は開いています。空には、助けにつながる2つの道があります。" data-es="Cuando las antenas caen y los cables mueren, el cielo sigue abierto. Allí arriba hay dos caminos que aún llegan a la ayuda.">When the towers fall and the cables die, the sky is still open. Two ways up there can still reach help.</p>
+          <p class="sec-sub" data-ja="アンテナが倒れ、ケーブルが断たれても、空は開かれたままです。その空には、助けへとつながる2つの道が残されています。" data-es="Cuando las torres caen y los cables se apagan, el cielo permanece abierto. Allá arriba quedan dos caminos que aún pueden llevar un llamado de ayuda.">When the towers fall and the cables fail, the sky remains open — and two paths above can still carry a call for help.</p>
         </div>
 
         <div class="card">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="📱 あなたのiPhoneは空に電話できる" data-es="📱 TU iPHONE PUEDE LLAMAR AL CIELO">📱 YOUR iPHONE CAN CALL THE SKY</h3>
-          <p style="margin:0;font-size:20px;line-height:1.55;color:var(--muted);" data-ja="iPhone 14以降では、携帯の電波もWi-Fiもないときでも、衛星経由で緊急サービスにつながります。電話アプリかメッセージアプリを開いて試してください — iPhoneが衛星接続を提案し、案内してくれます。短い質問に答え、表示に従って開けた空に向け、送信が終わるまでじっとしていてください。木や屋根は空をさえぎります — 開けた場所が最適です。無料で、すでにあなたの電話の中にあります。" data-es="En un iPhone 14 o más nuevo, cuando NO hay señal móvil ni Wi-Fi, tu iPhone aún puede contactar a los servicios de emergencia por satélite. Abre la app Teléfono o Mensajes e inténtalo — el iPhone ofrecerá la conexión por satélite y te guiará: responde sus preguntas cortas, apunta el teléfono hacia el cielo abierto como te indica, y quédate quieto mientras envía. Los árboles y los techos bloquean el cielo — un claro es lo mejor. Es gratis, y ya está dentro de tu teléfono.">On iPhone 14 or newer, when there is NO mobile signal and NO Wi-Fi, your iPhone can still reach emergency services by satellite. Open the Phone or Messages app and try — the iPhone will offer the satellite connection and guide you: answer its short questions, point the phone at the open sky as it shows you, and stay still while it sends. Trees and roofs block the sky — a clearing works best. This is free, and it is already inside your phone.</p>
+          <p style="margin:0;font-size:20px;line-height:1.55;color:var(--muted);" data-ja="iPhone 14以降では、携帯の電波もWi-Fiも届かない場所でも、衛星経由で緊急サービスにつながることができます。電話アプリかメッセージアプリを開いてお試しください — iPhoneが衛星接続を提案し、一つひとつ案内してくれます。短い質問に答え、表示に従って開けた空に向け、送信が終わるまで静かに持っていてください。木や屋根は空をさえぎります — 見晴らしの良い開けた場所が最適です。この機能は無料で、すでにあなたの電話の中に備わっています。" data-es="En un iPhone 14 o más nuevo, cuando NO hay señal móvil ni Wi-Fi, tu iPhone aún puede contactar a los servicios de emergencia por satélite. Abre la app Teléfono o Mensajes e inténtalo — el iPhone ofrecerá la conexión por satélite y te guiará paso a paso: responde sus breves preguntas, apunta el teléfono hacia el cielo abierto como te indica, y manténlo quieto mientras envía. Los árboles y los tejados bloquean el cielo — un espacio abierto y despejado es lo mejor. El servicio es gratuito, y ya está dentro de tu teléfono.">On an iPhone 14 or newer, when there is NO mobile signal and NO Wi-Fi, your iPhone can still reach emergency services by satellite. Open the Phone or Messages app and try — the iPhone will offer the satellite connection and guide you step by step: answer its brief questions, point the phone toward the open sky as it shows you, and hold still while it sends. Trees and rooftops block the sky — an open clearing works best. The service is free, and it is already inside your phone.</p>
         </div>
 
         <div class="card">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="🛰️ スターリンク — 軌道からのインターネット" data-es="🛰️ STARLINK — INTERNET DESDE LA ÓRBITA">🛰️ STARLINK — INTERNET FROM ORBIT</h3>
-          <p style="margin:0 0 16px;font-size:20px;line-height:1.55;color:var(--muted);" data-ja="スターリンクは、衛星から小さな平面アンテナに届くインターネットです。災害で携帯の基地局やケーブルは止まっても、空は止まりません。スターリンクのアンテナに必要なのは3つ — 空がよく見えること、電源（約50〜75ワット。ポータブル電源や車のバッテリーで何時間も動きます）、そしてWi-Fiがオンになっていること。避難所や市役所、救助チームが設置することが増えています — 停電中に「STARLINK」という名前のWi-Fiが見えたら、それは衛星インターネットです。接続すれば、Guardianも、メッセージも、ニュースも再び使えます。" data-es="Starlink es internet transmitido desde satélites a una pequeña antena plana. Las torres móviles y los cables pueden morir en una calamidad — el cielo no. Una antena Starlink necesita tres cosas: una vista despejada del cielo, energía (unos 50–75 vatios — una estación de energía portátil o la batería de un coche la mantiene funcionando durante horas) y su Wi-Fi encendido. Los centros de evacuación, las oficinas municipales y los equipos de rescate instalan una cada vez más — si durante un corte ves una red Wi-Fi llamada STARLINK, eso es internet por satélite: conéctate, y tu Guardian, tus mensajes y las noticias vuelven a funcionar.">Starlink is internet beamed from satellites to a small flat dish. Mobile towers and cables can die in a calamity — the sky does not. A Starlink dish needs three things: a clear view of the sky, power (about 50–75 watts — a portable power station or car battery runs it for hours), and its Wi-Fi switched on. Evacuation centers, city offices and rescue teams increasingly set one up — if you see a Wi-Fi network named STARLINK during an outage, that is satellite internet: connect, and your Guardian, messages and news work again.</p>
+          <p style="margin:0 0 16px;font-size:20px;line-height:1.55;color:var(--muted);" data-ja="スターリンクは、衛星から小さな平面アンテナへインターネットを届ける仕組みです。災害で携帯の基地局やケーブルが止まっても、空は止まりません。スターリンクのアンテナに必要なものは3つ — 空がよく見えること、電源（約50〜75ワット。ポータブル電源や車のバッテリーで何時間も動きます）、そしてWi-Fiがオンになっていること。避難所や市役所、救助チームが設置する例が増えています — 停電中に「STARLINK」という名前のWi-Fiが見えたら、それは衛星インターネットです。接続すれば、Guardianも、メッセージも、ニュースも再び使えるようになります。" data-es="Starlink lleva internet desde los satélites hasta una pequeña antena plana. Las torres móviles y los cables pueden fallar en una calamidad — el cielo no. Una antena Starlink requiere tres cosas: una vista despejada del cielo, energía (unos 50–75 vatios — una estación de energía portátil o la batería de un coche la mantiene funcionando durante horas) y su Wi-Fi encendido. Los centros de evacuación, las oficinas municipales y los equipos de rescate la instalan cada vez más — si durante un corte ves una red Wi-Fi llamada STARLINK, eso es internet por satélite: conéctate, y tu Guardian, tus mensajes y las noticias volverán a funcionar.">Starlink delivers internet from satellites to a small, flat dish. Mobile towers and cables may fail in a calamity — the sky does not. A Starlink dish requires three things: a clear view of the sky, power (about 50–75 watts — a portable power station or a car battery will run it for hours), and its Wi-Fi switched on. Evacuation centers, city offices, and rescue teams increasingly set one up — if, during an outage, you see a Wi-Fi network named STARLINK, that is satellite internet: connect, and your Guardian, your messages, and the news will work again.</p>
           <a class="btn btn-gold" href="https://www.starlink.com" target="_blank" rel="noopener" data-ja="🛰️ スターリンク — 公式サイト ↗" data-es="🛰️ STARLINK — SITIO OFICIAL ↗">🛰️ STARLINK — OFFICIAL SITE ↗</a>
         </div>
 
         <div class="card">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="正直なところ" data-es="LA LÍNEA HONESTA">THE HONEST LINE</h3>
-          <p style="margin:0;font-size:20px;line-height:1.55;color:var(--muted);" data-ja="このページ自体が接続を作ることはできません。そして衛星は無料の魔法ではありません — iPhoneの衛星サービスは緊急サービスと短いメッセージ用で、自由なインターネットではありません。スターリンクには専用のアンテナと契約が必要です。このGuardianにできるのは、空が道であることを、必要になる日の前にあなたに知っておいてもらうことです。" data-es="Esta página no puede crear una conexión por sí sola, y el satélite no es magia gratuita — el servicio por satélite del iPhone llega a los servicios de emergencia y a mensajes cortos, no al internet abierto; Starlink necesita su propia antena y una suscripción. Lo que este Guardian SÍ puede hacer es asegurarse de que sepas que el cielo es un camino — antes del día en que lo necesites.">This page cannot make a connection by itself, and satellite is not free magic — the iPhone satellite service reaches emergency services and short messages, not the open internet; Starlink needs its own dish and a subscription. What this Guardian CAN do is make sure you know the sky is a road — before the day you need it.</p>
+          <p style="margin:0;font-size:20px;line-height:1.55;color:var(--muted);" data-ja="このページ自体が接続を生み出すことはできません。そして衛星は無料の魔法ではありません — iPhoneの衛星サービスは緊急サービスと短いメッセージのためのもので、自由なインターネットではありません。スターリンクには専用のアンテナと契約が必要です。このGuardianにできるのは、空が一つの道であることを、必要になる日が来る前にあなたに知っておいていただくことです。" data-es="Esta página no puede crear una conexión por sí sola, y el satélite no es magia gratuita — el servicio por satélite del iPhone llega a los servicios de emergencia y a los mensajes cortos, no al internet abierto, y Starlink requiere su propia antena y una suscripción. Lo que este Guardian SÍ puede hacer es asegurarse de que sepas que el cielo es un camino — antes de que llegue el día en que lo necesites.">This page cannot create a connection by itself, and satellite is no free magic — the iPhone satellite service reaches emergency services and short messages, not the open internet, and Starlink requires its own dish and a subscription. What this Guardian CAN do is ensure that you know the sky is a road — before the day arrives when you need it.</p>
         </div>
       </section>
 
@@ -2375,22 +2375,22 @@
         <div class="sec-head">
           <h2 class="sec-title" id="goHomeTitle" data-ja="🏠 帰宅 — 家に帰る" data-es="🏠 IR A CASA">🏠 GO HOME</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="自宅の住所を一度だけ保存してください。電車が止まったとき、ワンタップで自宅までの徒歩ルートが開きます。" data-es="Guarda la dirección de tu casa una vez. Cuando los trenes se detengan, un toque abre las indicaciones a pie hasta tu casa.">Save your home address once. When the trains stop, one tap opens walking directions home.</p>
+          <p class="sec-sub" data-ja="自宅の住所を一度だけ保存しておけば、いつでも準備は整います。電車が止まったとき、ワンタップで自宅までの徒歩ルートが開きます。" data-es="Guarda la dirección de tu casa una sola vez, y quedará lista. Cuando los trenes se detengan, un solo toque abre las indicaciones a pie hasta tu casa.">Save your home address once, and it remains ready. When the trains stop, a single tap opens walking directions home.</p>
         </div>
 
-        <p class="honest-line" style="font-size:21px;" data-ja="2011年、ニックは帰宅のために7時間歩きました。このボタンは、あなたがそうならないためのものです。" data-es="En 2011, Nick caminó 7 horas para llegar a casa. Este botón es para que tú no tengas que hacerlo.">In 2011, Nick walked 7 hours to get home. This button is so you don't have to.</p>
+        <p class="honest-line" style="font-size:21px;" data-ja="2011年、ニックは帰宅のために7時間歩きました。このボタンは、あなたが同じ思いをしないためのものです。" data-es="En 2011, Nick caminó 7 horas para llegar a casa. Este botón existe para que tú nunca tengas que hacerlo.">In 2011, Nick walked 7 hours to reach home. This button exists so that you never have to.</p>
 
         <div class="card">
           <p id="ghSavedLine" style="display:none;margin:0 0 14px;font-size:21px;font-weight:800;color:var(--gold-bright);"></p>
           <a class="btn btn-gold evac-btn" id="ghGuide" href="#" target="_blank" rel="noopener" style="display:none;" data-ja="🏠 家まで案内して" data-es="🏠 GUÍAME A CASA">🏠 GUIDE ME HOME</a>
-          <p id="ghPrompt" style="margin:0 0 14px;font-size:21px;font-weight:700;color:var(--muted);" data-ja="まず下に自宅の住所を保存してください — 大きな「家まで案内して」ボタンがここに表示されます。" data-es="Primero guarda abajo la dirección de tu casa — luego aparecerá aquí el botón grande GUÍAME A CASA.">Save your home address below first — then the big GUIDE ME HOME button appears here.</p>
+          <p id="ghPrompt" style="margin:0 0 14px;font-size:21px;font-weight:700;color:var(--muted);" data-ja="まず下に自宅の住所を保存してください — 大きな「家まで案内して」ボタンが、ここに表示されます。" data-es="Primero guarda abajo la dirección de tu casa — luego aparecerá aquí el gran botón GUÍAME A CASA.">Please save your home address below first — the large GUIDE ME HOME button will then appear here.</p>
           <div class="form-row">
             <input type="text" id="ghInput" placeholder="Your home address" data-ja-ph="自宅の住所" data-es-ph="Dirección de tu casa" autocomplete="off" />
           </div>
           <button type="button" class="btn btn-gold" id="ghSave" data-ja="💾 自宅の住所を保存" data-es="💾 GUARDAR DIRECCIÓN DE CASA">💾 SAVE HOME ADDRESS</button>
           <div style="height:12px"></div>
           <button type="button" class="btn-reset" id="ghClear" style="display:none;" data-ja="🗑 保存した自宅を削除" data-es="🗑 BORRAR CASA GUARDADA">🗑 CLEAR SAVED HOME</button>
-          <p class="form-note" style="margin:14px 0 0;" data-ja="自宅の住所はこのスマホにのみ保存されます。" data-es="La dirección de tu casa se guarda solo en este teléfono.">Your home address is saved on this phone only.</p>
+          <p class="form-note" style="margin:14px 0 0;" data-ja="自宅の住所はこのスマホにのみ保存されます — 他の場所に送られることはありません。" data-es="La dirección de tu casa se guarda solo en este teléfono — en ningún otro lugar.">Your home address is kept on this phone only — nowhere else.</p>
           <p class="status-line" id="ghStatus" role="status"></p>
         </div>
       </section>
@@ -2435,11 +2435,11 @@
           document.getElementById('ghSave').addEventListener('click', function(){
             var v = input.value.trim();
             if(!v){
-              status.textContent = sgT('Please type your home address first.', 'まず自宅の住所を入力してください。', 'Primero escribe la dirección de tu casa.');
+              status.textContent = sgT('Please enter your home address first.', 'まず自宅の住所をご入力ください。', 'Primero escribe la dirección de tu casa, por favor.');
               return;
             }
             store(v);
-            status.textContent = sgT('✅ Home saved. The GUIDE ME HOME button is ready.', '✅ 自宅を保存しました。「家まで案内して」ボタンの準備ができました。', '✅ Casa guardada. El botón GUÍAME A CASA está listo.');
+            status.textContent = sgT('✅ Home saved. The GUIDE ME HOME button is now ready.', '✅ 自宅を保存しました。「家まで案内して」ボタンの準備が整いました。', '✅ Casa guardada. El botón GUÍAME A CASA ya está listo.');
             render();
           });
           clearBtn.addEventListener('click', function(){
@@ -2457,7 +2457,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="lifeTitle" data-ja="🧭 ライフライン — 近くの施設" data-es="🧭 SERVICIOS CERCANOS — CERCA DE TI">🧭 LIFELINE — FIND NEAR YOU</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="ボタンをタップすると、現在地から最寄りの施設への道順が表示されます。" data-es="Toca cualquier botón — indicaciones hasta el más cercano, desde donde estás.">Tap any button — directions to the nearest one, from where you are standing.</p>
+          <p class="sec-sub" data-ja="いずれかの行き先を選ぶと、現在地から最寄りの施設への道順が表示されます。" data-es="Elige cualquier destino — y recibe indicaciones hasta el más cercano, desde exactamente donde estás.">Select any destination — and receive directions to the nearest one, from exactly where you stand.</p>
         </div>
 
         <div class="grid2">
@@ -2471,7 +2471,7 @@
           <button type="button" class="btn life-tile c-gold hbtn" data-target="taxi" data-title="🚕 TAXI — CHOOSE YOUR RIDE" data-title-ja="🚕 タクシー — 乗り物を選ぶ" data-title-es="🚕 TAXI — ELIGE TU VIAJE" data-ja-html="<span class=&quot;tile-ic&quot; aria-hidden=&quot;true&quot;>🚕</span><span class=&quot;tile-lb&quot;>タクシー</span>" data-es-html="<span class=&quot;tile-ic&quot; aria-hidden=&quot;true&quot;>🚕</span><span class=&quot;tile-lb&quot;>TAXI</span><span class=&quot;jp&quot;>タクシー</span>"><span class="tile-ic" aria-hidden="true">🚕</span><span class="tile-lb">TAXI</span><span class="jp">タクシー</span></button>
           <a class="btn life-tile c-blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%83%90%E3%82%B9%E5%81%9C" target="_blank" rel="noopener" data-ja-html="<span class=&quot;tile-ic&quot; aria-hidden=&quot;true&quot;>🚌</span><span class=&quot;tile-lb&quot;>バス停</span>" data-es-html="<span class=&quot;tile-ic&quot; aria-hidden=&quot;true&quot;>🚌</span><span class=&quot;tile-lb&quot;>PARADA DE AUTOBÚS</span><span class=&quot;jp&quot;>バス停</span>"><span class="tile-ic" aria-hidden="true">🚌</span><span class="tile-lb">BUS STOP</span><span class="jp">バス停</span></a>
         </div>
-        <p class="honest-line" data-ja-html="すべてのボタンでGoogleマップが<b>すぐに</b>開きます — 現在地からの案内が始まります。待つ必要も、このページでの位置情報の許可も不要です。" data-es-html="Todos los botones abren Google Maps <b>enseguida</b> — las indicaciones parten desde donde estás. Sin esperas y sin permiso de ubicación en esta página.">Every button opens Google Maps <b>right away</b> — directions start from where you are standing. No waiting, no location permission needed on this page.</p>
+        <p class="honest-line" data-ja-html="すべてのボタンでGoogleマップが<b>すぐに</b>開きます — 案内は、あなたが立っているその場所から始まります。お待ちいただく必要はなく、このページでの位置情報の許可も不要です。" data-es-html="Todos los botones abren Google Maps <b>de inmediato</b> — con indicaciones que parten exactamente desde donde estás. Sin esperas y sin necesidad de permiso de ubicación en esta página.">Every button opens Google Maps <b>immediately</b> — with directions beginning from exactly where you stand. There is no waiting, and no location permission is required on this page.</p>
         <p class="status-line" id="lifeStatus" role="status"></p>
       </section>
 
@@ -2480,13 +2480,13 @@
         <div class="sec-head">
           <h2 class="sec-title" id="taxiTitle" data-ja="🚕 タクシー — 乗り物を選ぶ" data-es="🚕 TAXI — ELIGE TU VIAJE">🚕 TAXI — CHOOSE YOUR RIDE</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="タクシー乗り場へ歩く、電話で呼ぶ、アプリで予約する — 自分に合った方法を選んでください。" data-es="Camina hasta una parada de taxi, llama por teléfono o reserva con una aplicación — elige lo que te funcione.">Walk to a taxi stand, call by phone, or book with an app — choose what works for you.</p>
+          <p class="sec-sub" data-ja="タクシー乗り場へ歩く、電話で呼ぶ、アプリで予約する — ご都合に最も合った方法をお選びください。" data-es="Camina hasta una parada de taxi, llama por teléfono o reserva con una aplicación — y elige la opción que mejor te sirva.">Walk to a taxi stand, call by phone, or book through an app — and choose whichever serves you best.</p>
         </div>
 
         <a class="btn btn-gold evac-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC%E4%B9%97%E3%82%8A%E5%A0%B4" target="_blank" rel="noopener" data-ja-html="🚕 最寄りの<br />タクシー乗り場" data-es-html="🚕 PARADA DE TAXI<br />MÁS CERCANA">🚕 NEAREST<br />TAXI STAND</a>
 
         <h3 class="taxi-head" data-ja="📞 タクシーを呼ぶ — 東京" data-es="📞 LLAMAR UN TAXI — TOKIO">📞 CALL A TAXI — TOKYO</h3>
-        <p class="honest-line" style="margin:0 2px 14px;" data-ja="電話配車は東京中心部（23区・武蔵野市・三鷹市）が対象です。このエリア外では、タクシー乗り場かアプリをご利用ください。" data-es="Despacho telefónico para el centro de Tokio (23 distritos especiales, Musashino y Mitaka). Fuera de esta zona, usa una parada de taxi o una aplicación.">Phone dispatch for central Tokyo (23 wards, Musashino, Mitaka). Outside this area, use the taxi stand or an app.</p>
+        <p class="honest-line" style="margin:0 2px 14px;" data-ja="電話配車は東京中心部（23区・武蔵野市・三鷹市）が対象エリアです。このエリア外では、タクシー乗り場かアプリをご利用ください。" data-es="El despacho telefónico atiende el centro de Tokio (23 distritos especiales, Musashino y Mitaka). Fuera de esta zona, por favor usa una parada de taxi o una aplicación.">Phone dispatch serves central Tokyo (23 wards, Musashino, Mitaka). Beyond this area, please use a taxi stand or an app.</p>
 
         <a class="btn taxi-call" href="tel:05031016999" data-ja-html="<span class=&quot;co&quot;>日本交通 (Nihon Kotsu)</span><span class=&quot;num&quot;>050-3101-6999</span><small>タップで電話 · 24時間</small>" data-es-html="<span class=&quot;co&quot;>Nihon Kotsu (日本交通)</span><span class=&quot;num&quot;>050-3101-6999</span><small>Toca para llamar · 24 horas</small>"><span class="co">Nihon Kotsu (日本交通)</span><span class="num">050-3101-6999</span><small>Tap to call · 24 hours</small></a>
         <a class="btn taxi-call" href="tel:05031164791" data-ja-html="<span class=&quot;co&quot;>日本交通 — 英語専用ダイヤル</span><span class=&quot;num&quot;>050-3116-4791</span><small>タップで電話 · 英語対応</small>" data-es-html="<span class=&quot;co&quot;>Nihon Kotsu — LÍNEA EN INGLÉS (日本交通)</span><span class=&quot;num&quot;>050-3116-4791</span><small>Toca para llamar · Atención en inglés</small>"><span class="co">Nihon Kotsu — ENGLISH LINE (日本交通)</span><span class="num">050-3116-4791</span><small>Tap to call · English spoken</small></a>
@@ -2498,7 +2498,7 @@
         <h3 class="taxi-head" data-ja="📱 タクシーアプリ・ウェブサイト" data-es="📱 APLICACIONES Y SITIOS WEB DE TAXI">📱 TAXI APPS &amp; WEBSITES</h3>
         <a class="btn taxi-app" href="https://go.goinc.jp/" target="_blank" rel="noopener" data-ja-html="GO — 日本のタクシーアプリ ↗" data-es-html="GO — LA APLICACIÓN DE TAXI DE JAPÓN ↗">GO — JAPAN'S TAXI APP ↗</a>
         <a class="btn taxi-app" href="https://www.uber.com/jp/en/r/cities/taxi/tokyo-tokyo-jp/" target="_blank" rel="noopener" data-ja="Uberタクシー（東京）↗" data-es="Uber Taxi (Tokio) ↗">UBER TAXI (TOKYO) ↗</a>
-        <p class="taxi-note" data-ja="日本では、Uberは認可を受けたタクシーを手配します。アプリのみ — 電話予約はできません。" data-es="En Japón, Uber envía un taxi con licencia. Solo por la aplicación — no hay reserva por teléfono.">In Japan, Uber sends a licensed taxi. App only — no phone booking.</p>
+        <p class="taxi-note" data-ja="日本では、Uberは認可を受けたタクシーを手配します。ご予約はアプリのみ — 電話予約は承っておりません。" data-es="En Japón, Uber envía un taxi con licencia. La reserva es solo por la aplicación — no hay reserva por teléfono.">In Japan, Uber dispatches a licensed taxi. Booking is by app only — there is no phone booking.</p>
         <a class="btn taxi-app" href="https://www.sride.jp/en/" target="_blank" rel="noopener">S.RIDE ↗</a>
       </section>
 
@@ -2507,7 +2507,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="exploreTitle" data-ja="🧭 近くを探索" data-es="🧭 EXPLORAR CERCA DE MÍ">🧭 EXPLORE NEAR ME</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="新しい駅に降りたら、周りに何があるか見てみましょう。" data-es="¿Bajaste del tren en un lugar nuevo? Mira lo que hay a tu alrededor.">Stepped off the train somewhere new? See what's around you.</p>
+          <p class="sec-sub" data-ja="初めての駅に降りたら、周りに何があるか、ぜひ見てみましょう。" data-es="¿Bajaste del tren en un lugar desconocido? Tómate un momento para descubrir lo que te rodea.">Stepped off the train somewhere unfamiliar? Take a moment to discover what surrounds you.</p>
         </div>
 
         <div class="grid2">
@@ -2526,7 +2526,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="guideTitle" data-ja="⚠️ 防災ガイド" data-es="⚠️ GUÍA DE DESASTRES">⚠️ DISASTER GUIDE</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="日本の公式ガイダンスを大きな文字で。必要なときのために、今読んでおきましょう。" data-es="Guía oficial de Japón, en letra grande. Léela ahora — antes de necesitarla.">Official Japan guidance, in big print. Read it now — before you need it.</p>
+          <p class="sec-sub" data-ja="日本の公式ガイダンスを、大きな文字で分かりやすくお届けします。必要になる日のために、今のうちに読んでおきましょう。" data-es="La guía oficial de Japón, presentada en letra grande y clara. Léela ahora — antes de que llegue el día en que la necesites.">Japan's official guidance, presented in large, clear print. Read it now — before the day arrives when you need it.</p>
         </div>
 
         <button type="button" class="btn btn-gold listen-btn" id="listenGuide" data-ja="🔊 聞く" data-es="🔊 ESCUCHAR">🔊 LISTEN</button>
@@ -2564,14 +2564,14 @@
 
         <div class="card guide-card">
           <h3 data-ja="📱 Safety Tips アプリ" data-es="📱 APLICACIÓN SAFETY TIPS">📱 SAFETY TIPS APP</h3>
-          <p data-ja-html="<b>Safety Tips</b> は観光庁の無料公式アプリです。地震・津波・気象の警報を<b>英語</b>やその他の言語で知らせてくれます — 日本を訪れる方や外国人住民のために作られました。" data-es-html="<b>Safety Tips</b> es la aplicación oficial gratuita de la Agencia de Turismo de Japón. Envía alertas de terremotos, tsunamis y clima en <b>inglés</b> y otros idiomas — creada para visitantes y residentes extranjeros en Japón."><b>Safety Tips</b> is the free official app from the Japan Tourism Agency. It sends earthquake, tsunami, and weather alerts in <b>English</b> and other languages — made for visitors and foreign residents in Japan.</p>
-          <p data-ja="気象庁から、公式の気象警報と災害情報を入手できます：" data-es="Obtén avisos meteorológicos oficiales e información de desastres de la Agencia Meteorológica de Japón:">Get official weather warnings and disaster information from the Japan Meteorological Agency:</p>
+          <p data-ja-html="<b>Safety Tips</b> は観光庁の無料公式アプリです。地震・津波・気象の警報を<b>英語</b>やその他の言語で知らせてくれます — 日本を訪れる方や外国人住民のために作られたものです。" data-es-html="<b>Safety Tips</b> es la aplicación oficial gratuita de la Agencia de Turismo de Japón. Envía alertas de terremotos, tsunamis y clima en <b>inglés</b> y otros idiomas — creada especialmente para visitantes y residentes extranjeros en Japón."><b>Safety Tips</b> is the free official app from the Japan Tourism Agency. It sends earthquake, tsunami, and weather alerts in <b>English</b> and other languages — created especially for visitors and foreign residents in Japan.</p>
+          <p data-ja="公式の気象警報と災害情報は、気象庁から入手できます：" data-es="Los avisos meteorológicos oficiales y la información de desastres están disponibles en la Agencia Meteorológica de Japón:">Official weather warnings and disaster information are available from the Japan Meteorological Agency:</p>
           <a class="btn btn-gold" href="https://www.jma.go.jp/" target="_blank" rel="noopener" data-ja="気象庁 ↗" data-es="AGENCIA METEOROLÓGICA DE JAPÓN ↗">JAPAN METEOROLOGICAL AGENCY ↗</a>
         </div>
 
         <div class="card guide-card">
           <h3 data-ja="☎️ 災害用伝言ダイヤル 171" data-es="☎️ TELÉFONO DE MENSAJES DE DESASTRE 171">☎️ DISASTER MESSAGE DIAL 171</h3>
-          <p data-ja-html="災害後に電話がつながりにくいとき、日本の<b>災害用伝言ダイヤル</b>を使えば、家族への伝言を録音したり聞いたりできます：" data-es-html="Cuando las líneas telefónicas están saturadas tras un desastre, el <b>Teléfono de Mensajes de Emergencia</b> de Japón te permite grabar y escuchar mensajes de voz para tu familia:">When phone lines are jammed after a disaster, Japan's <b>Disaster Emergency Message Dial</b> lets you leave and hear voice messages for family:</p>
+          <p data-ja-html="災害後に電話がつながりにくいとき、日本の<b>災害用伝言ダイヤル</b>を使えば、家族への伝言を録音したり聞いたりできます：" data-es-html="Cuando las líneas telefónicas están saturadas tras un desastre, el <b>Teléfono de Mensajes de Emergencia</b> de Japón te permite grabar y escuchar mensajes de voz para tu familia:">When phone lines are jammed after a disaster, Japan's <b>Disaster Emergency Message Dial</b> makes it possible to record and retrieve voice messages for your family:</p>
           <ul>
             <li data-ja-html="<b>171</b> に電話する" data-es-html="Marca <b>171</b>">Dial <b>171</b></li>
             <li data-ja-html="<b>1</b> を押して伝言を<b>録音</b>する（「無事です」など）" data-es-html="Pulsa <b>1</b> para <b>grabar</b> un mensaje («Estoy a salvo»)">Press <b>1</b> to <b>record</b> a message ("I am safe")</li>
@@ -2586,7 +2586,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="bagTitle" data-ja="🎒 防災バッグ — チェックリスト" data-es="🎒 LISTA DE EMERGENCIA — MOCHILA">🎒 EMERGENCY CHECKLIST — GO-BAG</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="一度用意して、玄関に置いておきましょう。チェックはこのスマホに保存されます。" data-es="Prepárala una vez y déjala junto a la puerta. Las marcas se guardan en este teléfono.">Pack it once, keep it by the door. Ticks are saved on this phone.</p>
+          <p class="sec-sub" data-ja="一度しっかりと用意し、必要なときにすぐ持ち出せるよう、玄関のそばに置いておきましょう。チェックはこのスマホに保存されます。" data-es="Prepárala una vez, con esmero, y déjala junto a la puerta, lista para el momento en que la necesites. Las marcas se guardan en este teléfono.">Prepare it once, and keep it by the door, ready for the moment it is needed. Your checkmarks are saved on this phone.</p>
         </div>
 
         <div class="card">
@@ -2662,7 +2662,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="contactTitle" data-ja="👨‍👩‍👧 緊急連絡先" data-es="👨‍👩‍👧 MIS CONTACTOS DE EMERGENCIA">👨‍👩‍👧 MY EMERGENCY CONTACTS</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="最大3人まで追加できます。このスマホにのみ保存されます — 名前をタップすると電話できます。" data-es="Añade hasta 3 personas. Se guardan solo en este teléfono — toca un nombre para llamar.">Add up to 3 people. Saved on this phone only — tap a name to call.</p>
+          <p class="sec-sub" data-ja="信頼できる方を最大3人まで追加できます。連絡先はこのスマホにのみ保存されます — 名前をタップすると、そのまま電話できます。" data-es="Añade hasta 3 personas de confianza. Se guardan solo en este teléfono — toca un nombre para llamar.">Add up to 3 people you trust. They are saved on this phone only — tap a name to call.</p>
         </div>
 
         <div id="contactList"></div>
@@ -2678,7 +2678,7 @@
 
         <div class="card" style="border-color:var(--gold-deep);">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="🇵🇭 フィリピン大使館 — 東京" data-es="🇵🇭 EMBAJADA DE FILIPINAS — TOKIO">🇵🇭 PHILIPPINE EMBASSY — TOKYO</h3>
-          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="日本で助けやニュース、公式のお知らせが必要なフィリピン国籍の方へ。" data-es="Para ciudadanos filipinos en Japón que necesitan ayuda, noticias y avisos oficiales.">For Filipino citizens in Japan who need help, news, and official notices.</p>
+          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="日本で支援やニュース、公式のお知らせをお求めのフィリピン国籍の方へ。" data-es="Para los ciudadanos filipinos en Japón que buscan asistencia, noticias y anuncios oficiales.">For Filipino citizens in Japan seeking assistance, news, and official announcements.</p>
           <a class="btn btn-gold" href="https://tokyo.philembassy.net/" target="_blank" rel="noopener" data-ja="フィリピン大使館 東京 ↗" data-es="EMBAJADA DE FILIPINAS EN TOKIO ↗">PHILIPPINE EMBASSY TOKYO ↗</a>
         </div>
       </section>
@@ -2708,7 +2708,7 @@
             if(contacts.length === 0){
               var empty = document.createElement('div');
               empty.className = 'card';
-              empty.innerHTML = '<p style="margin:0;font-size:21px;color:var(--muted);">' + sgT('No contacts yet. Add family or a close friend below — in an emergency, one tap calls them.', 'まだ連絡先がありません。下から家族や親しい友人を追加してください — 緊急時にワンタップで電話できます。', 'Aún no hay contactos. Añade abajo a un familiar o amigo cercano — en una emergencia, un toque les llama.') + '</p>';
+              empty.innerHTML = '<p style="margin:0;font-size:21px;color:var(--muted);">' + sgT('No contacts yet. Add a family member or a close friend below — so that in an emergency, a single tap reaches them.', 'まだ連絡先がありません。下からご家族や親しいご友人を追加してください — 緊急時には、ワンタップでその方へ電話できます。', 'Aún no hay contactos. Añade abajo a un familiar o a un amigo cercano — para que, en una emergencia, un solo toque les llame.') + '</p>';
               listEl.appendChild(empty);
             }
             contacts.forEach(function(c, i){
@@ -2733,7 +2733,7 @@
           document.getElementById('cAdd').addEventListener('click', function(){
             var name = document.getElementById('cName').value.trim();
             var phone = document.getElementById('cPhone').value.trim();
-            if(!name || !phone){ noteEl.textContent = sgT('Please type both a name and a phone number.', '名前と電話番号の両方を入力してください。', 'Escribe un nombre y un número de teléfono.'); return; }
+            if(!name || !phone){ noteEl.textContent = sgT('Please enter both a name and a phone number.', '名前と電話番号の両方をご入力ください。', 'Escribe un nombre y un número de teléfono, por favor.'); return; }
             if(contacts.length >= 3){ noteEl.textContent = sgT('You already have 3 contacts — the maximum.', '連絡先はすでに3件あります（上限です）。', 'Ya tienes 3 contactos — el máximo.'); return; }
             contacts.push({ name:name, phone:phone });
             save(contacts);
@@ -2756,23 +2756,23 @@
 
         <div class="card" id="card-soslight">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="🔦 SOSライト信号" data-es="🔦 SEÑAL DE LUZ SOS">🔦 SOS LIGHT SIGNAL</h3>
-          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="画面全体がSOS信号（短い点滅3回・長い点滅3回・短い点滅3回）で点滅します — 夜間や瓦礫の中でも遠くから見えます。点滅中の画面をタップすると止まります。" data-es="Convierte toda tu pantalla en una señal SOS parpadeante (3 cortos · 3 largos · 3 cortos) — visible desde lejos de noche o entre escombros. Toca la pantalla parpadeante para detenerla.">Turns your whole screen into a flashing SOS signal (3 short · 3 long · 3 short) — visible far away at night or in rubble. Tap the flashing screen to stop.</p>
+          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="画面全体がSOS信号（短い点滅3回・長い点滅3回・短い点滅3回）で点滅します — 夜間や瓦礫の中でも、遠くからよく見えます。点滅中の画面をタップすると止まります。" data-es="Convierte toda tu pantalla en una señal SOS parpadeante (3 cortos · 3 largos · 3 cortos) — visible desde lejos, de noche o entre escombros. Toca la pantalla parpadeante para detenerla.">Turns your whole screen into a flashing SOS signal (3 short · 3 long · 3 short) — visible from far away, at night or amid rubble. Tap the flashing screen to stop.</p>
           <button type="button" class="btn btn-red" id="sosLightBtn" data-ja="🔦 SOSライトを開始" data-es="🔦 INICIAR LUZ SOS">🔦 START SOS LIGHT</button>
           <div style="height:14px"></div>
           <button type="button" class="btn siren-btn" id="sirenBtn" data-ja="🚨 サイレン＋ライトを開始" data-es="🚨 INICIAR SIRENA + LUZ">🚨 START SIREN + LIGHT</button>
-          <p style="margin:14px 0 0;font-size:20px;color:var(--muted);" data-ja="大きな2トーンのサイレン音が、SOSライトと一緒に作動します。点滅中の画面をタップすると、音も光も両方止まります。音はタップした後でのみ鳴ります — それがブラウザのルールです。" data-es="La sirena fuerte de dos tonos suena junto con la luz SOS. Toca la pantalla parpadeante para detener ambas. El sonido solo suena después de tocar — es una regla del navegador.">The loud two-tone siren sounds together with the SOS light. Tap the flashing screen to stop both. Sound plays only after you tap — that is a browser rule.</p>
+          <p style="margin:14px 0 0;font-size:20px;color:var(--muted);" data-ja="大きな2トーンのサイレン音が、SOSライトとともに作動します。点滅中の画面をタップすると、音も光も両方止まります。音はタップした後でのみ鳴ります — それがブラウザのルールです。" data-es="La sirena fuerte de dos tonos suena junto con la luz SOS. Toca la pantalla parpadeante para detener ambas. El sonido solo suena después de que tocas — es una regla del navegador.">The loud two-tone siren sounds together with the SOS light. Tap the flashing screen to stop both. Sound plays only after you tap — that is a rule of the browser.</p>
         </div>
 
         <div class="card" id="card-imsafe">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="💬 「無事です」メッセージ" data-es="💬 MENSAJE «ESTOY A SALVO»">💬 "I'M SAFE" MESSAGE</h3>
-          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="災害後は電話がつながりにくくなりますが、テキストメッセージは届きやすくなります。ワンタップで、現在地付きのメッセージを家族に送る準備ができます。" data-es="Tras un desastre, las líneas telefónicas se saturan, pero los mensajes de texto sí llegan. Un toque prepara un mensaje con tu ubicación para tu familia.">After a disaster, phone lines jam but text messages get through. One tap prepares a message with your location for your family.</p>
+          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="災害後は電話がつながりにくくなりますが、テキストメッセージは届きやすくなります。ワンタップで、現在地を添えたメッセージをご家族へ送る準備が整います。" data-es="Tras un desastre, las líneas telefónicas se saturan, pero los mensajes de texto sí llegan. Un solo toque prepara un mensaje con tu ubicación, listo para enviar a tu familia.">After a disaster, phone lines become jammed, yet text messages still get through. A single tap prepares a message with your location, ready to send to your family.</p>
           <button type="button" class="btn btn-green" id="imSafeBtn" data-ja="💬 「無事です」＋現在地を送る" data-es="💬 ENVIAR «ESTOY A SALVO» + MI UBICACIÓN">💬 SEND "I'M SAFE" + MY LOCATION</button>
           <p class="status-line" id="imSafeStatus" role="status"></p>
         </div>
 
         <div class="card" id="card-phrases">
           <h3 style="margin:0 0 6px;font-size:25px;font-weight:900;" data-ja="🗣️ 緊急フレーズ" data-es="🗣️ FRASES DE EMERGENCIA">🗣️ EMERGENCY PHRASES</h3>
-          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="大きな日本語の文字を近くの人に見せてください — 意味が伝わり、助けてもらえます。" data-es="Muestra el texto grande en japonés a las personas cercanas — lo entenderán y te ayudarán.">Show the big Japanese text to people nearby — they will understand and help.</p>
+          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="大きな日本語の文字を近くの方にお見せください — 意味が伝わり、きっと助けていただけます。" data-es="Muestra el texto grande en japonés a las personas cercanas — te entenderán y te ayudarán.">Show the large Japanese text to those nearby — they will understand you, and they will help.</p>
         </div>
         <div class="card phrase-card">
           <div class="phrase-jp">助けてください</div>
@@ -2793,7 +2793,7 @@
 
         <div class="card" id="card-train">
           <h3 style="margin:0 0 8px;font-size:25px;font-weight:900;" data-ja="🚃 運行情報 — 公式" data-es="🚃 ESTADO DE TRENES — OFICIAL">🚃 TRAIN STATUS — OFFICIAL</h3>
-          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="地震の後は、安全確認のため電車が止まります。移動の前に公式ページを確認してください。" data-es="Tras un terremoto, los trenes se detienen para revisiones de seguridad. Consulta las páginas oficiales antes de viajar.">After a quake, trains stop for safety checks. Check the official pages before you travel.</p>
+          <p style="margin:0 0 14px;font-size:20px;color:var(--muted);" data-ja="地震の後は、安全確認のため電車が止まります。移動の前に、公式ページをご確認ください。" data-es="Tras un terremoto, los trenes se detienen para revisiones de seguridad. Por favor consulta las páginas oficiales antes de viajar.">After a quake, trains stop for safety checks. Please check the official pages before you travel.</p>
           <div class="grid2">
             <a class="btn" href="https://traininfo.jreast.co.jp/train_info/e/kanto.aspx" target="_blank" rel="noopener" data-ja-html="🚃 JR東日本 ↗<br /><small>公式の鉄道情報</small>" data-es-html="🚃 JR EAST ↗<br /><small>Información oficial de trenes</small>">🚃 JR EAST ↗<br /><small>Official train information</small></a>
             <a class="btn" href="https://www.tokyometro.jp/en/" target="_blank" rel="noopener" data-ja-html="🚇 東京メトロ ↗<br /><small>公式の鉄道情報</small>" data-es-html="🚇 TOKYO METRO ↗<br /><small>Información oficial de trenes</small>">🚇 TOKYO METRO ↗<br /><small>Official train information</small></a>
@@ -2901,11 +2901,11 @@
 
       <!-- ================= FOOTER ================= -->
       <footer id="pageFooter">
-        <p data-ja-html="<b>SAFEWAY GUARDIAN</b> — 地域の安全を守るためのコンパニオンです。<br />緊急時は必ず <b>110</b> / <b>119</b> へ電話してください。<br />公式情報：気象庁（<a href=&quot;https://www.jma.go.jp/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>jma.go.jp</a>）。" data-es-html="<b>SAFEWAY GUARDIAN</b> — un compañero de seguridad para la comunidad.<br />En una emergencia llama siempre al <b>110</b> / <b>119</b>.<br />Información oficial: Agencia Meteorológica de Japón (<a href=&quot;https://www.jma.go.jp/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>jma.go.jp</a>)."><b>SAFEWAY GUARDIAN</b> — a community safety companion.<br />
+        <p data-ja-html="<b>SAFEWAY GUARDIAN</b> — 地域の安全に寄り添うコンパニオンです。<br />緊急時は必ず <b>110</b> / <b>119</b> へ電話してください。<br />公式情報：気象庁（<a href=&quot;https://www.jma.go.jp/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>jma.go.jp</a>）。" data-es-html="<b>SAFEWAY GUARDIAN</b> — un compañero dedicado a la seguridad de la comunidad.<br />En una emergencia llama siempre al <b>110</b> / <b>119</b>.<br />Información oficial: Agencia Meteorológica de Japón (<a href=&quot;https://www.jma.go.jp/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>jma.go.jp</a>)."><b>SAFEWAY GUARDIAN</b> — a companion devoted to the safety of the community.<br />
         In an emergency always call <b>110</b> / <b>119</b>.<br />
         Official information: Japan Meteorological Agency (<a href="https://www.jma.go.jp/" target="_blank" rel="noopener">jma.go.jp</a>).</p>
         <p class="credit" data-ja="作成：Nick Santiago" data-es="Creado por Nick Santiago">Created by Nick Santiago</p>
-        <p style="margin:10px 0 0;" data-ja="🔒 プライバシー：あなたの位置情報は、あなたの地域を表示するためだけに、あなたの端末の中でのみ読み取られます。このページが位置情報をサーバーへ送ったり、保存したりすることは決してありません。" data-es="🔒 Privacidad: tu ubicación se lee solo en tu propio dispositivo, para mostrar tu zona. Esta página nunca envía tu ubicación a ningún servidor ni la guarda.">🔒 Privacy: your location is read only on your own device, to show your area. This page never sends your location to any server and never stores it.</p>
+        <p style="margin:10px 0 0;" data-ja="🔒 プライバシー：あなたの位置情報は、あなたの地域を表示するためだけに、あなたの端末の中でのみ読み取られます。このページが位置情報をサーバーへ送ったり、保存したりすることは決してありません。" data-es="🔒 Privacidad: tu ubicación se lee solo en tu propio dispositivo, para mostrar tu zona. Esta página nunca envía tu ubicación a ningún servidor ni la guarda.">🔒 Privacy: your location is read only on your own device, solely to show your area. This page never sends your location to any server, and never stores it.</p>
         <p class="seal">© 2026 Nick Santiago · Free to use · Copying or republishing without permission is not allowed.</p>
       </footer>
 
@@ -2914,7 +2914,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="trTitle" data-ja="🌐 翻訳" data-es="🌐 TRADUCTOR">🌐 TRANSLATOR</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="翻訳はGoogle翻訳で開きます — Googleの無料サービスです。方向をタップして始めてください。" data-es="La traducción se abre en Google Traductor, un servicio gratuito de Google. Toca una dirección para empezar.">Translation opens in Google Translate — a free service by Google. Tap a direction to start.</p>
+          <p class="sec-sub" data-ja="翻訳はGoogle翻訳で開きます — Googleの無料サービスです。方向をタップしてご利用ください。" data-es="La traducción se abre en Google Traductor, un servicio gratuito de Google. Toca una dirección para comenzar.">Translation opens in Google Translate — a free service by Google. Tap a direction to begin.</p>
         </div>
 
         <div class="card">
@@ -2924,7 +2924,7 @@
           <a class="btn tr-link" href="https://translate.google.com/?sl=en&amp;tl=tl&amp;op=translate" target="_blank" rel="noopener" data-ja="英語 → タガログ語 ↗" data-es="INGLÉS → TAGALO ↗">ENGLISH → TAGALOG ↗</a>
           <a class="btn tr-link" href="https://translate.google.com/" target="_blank" rel="noopener" data-ja="Google翻訳を開く ↗" data-es="ABRIR GOOGLE TRADUCTOR ↗">OPEN GOOGLE TRANSLATE ↗</a>
         </div>
-        <p class="honest-line" data-ja="翻訳はGoogle翻訳で開きます — Googleの無料サービスです。マイクと読み上げはGoogle翻訳の中で使えます。" data-es="La traducción se abre en Google Traductor, un servicio gratuito de Google. El micrófono y la voz están dentro de Google Traductor.">Translation opens in Google Translate — a free service by Google. Its microphone and speaker are inside Google Translate.</p>
+        <p class="honest-line" data-ja="翻訳はGoogle翻訳で開きます — Googleの無料サービスです。マイクと読み上げは、Google翻訳の中でご利用いただけます。" data-es="La traducción se abre en Google Traductor, un servicio gratuito de Google. El micrófono y la voz se encuentran dentro de Google Traductor.">Translation opens in Google Translate — a free service by Google. Its microphone and voice features are found inside Google Translate.</p>
       </section>
 
       <!-- ================= 9C) NEWS — LIVE & OFFICIAL ================= -->
@@ -2932,7 +2932,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="newsTitle" data-ja="📰 ニュース — ライブ・公式" data-es="📰 NOTICIAS — EN VIVO Y OFICIALES">📰 NEWS — LIVE &amp; OFFICIAL</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="公式情報源のみです。ボタンをタップすると、公式サイトが開きます。" data-es="Solo fuentes oficiales. Toca cualquier botón para abrir el sitio oficial.">Official sources only. Tap any button to open the official site.</p>
+          <p class="sec-sub" data-ja="公式情報源のみを厳選しました。ボタンをタップすると、公式サイトが直接開きます。" data-es="Solo fuentes oficiales — toca cualquier botón para abrir directamente el sitio oficial.">Official sources only — tap any button to open the official site directly.</p>
         </div>
 
         <div class="link-list">
@@ -2951,7 +2951,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="radioTitle" data-ja="📻 ラジオ — ライブで聞く" data-es="📻 RADIO — ESCUCHAR EN VIVO">📻 RADIO — LISTEN LIVE</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="公式ライブラジオです。タップで聞けます — インターネットが必要です（下の電池ラジオを除く）。" data-es="Radio oficial en vivo. Toca para escuchar — necesita internet, excepto la radio a pilas de abajo.">Official live radio. Tap to listen — needs internet, except the battery radio below.</p>
+          <p class="sec-sub" data-ja="公式ライブラジオです。タップでお聞きいただけます — インターネット接続が必要です（下記の電池ラジオを除く）。" data-es="Radio oficial en vivo — toca para escuchar. Se requiere conexión a internet, excepto para la radio a pilas descrita abajo.">Official live radio — tap to listen. An internet connection is required, except for the battery radio described below.</p>
         </div>
 
         <div class="link-list">
@@ -2963,11 +2963,11 @@
 
         <div class="card battery-card">
           <h3 data-ja="🔋 電池ラジオ — 東京" data-es="🔋 RADIO A PILAS — TOKIO">🔋 BATTERY RADIO — TOKYO</h3>
-          <p class="battery-line" data-ja="インターネットが使えないときは、電池式ラジオでこれらの周波数を聞いてください。" data-es="Cuando no hay internet, escucha estas frecuencias en una radio a pilas.">When the internet is down, tune a battery radio to these frequencies.</p>
+          <p class="battery-line" data-ja="インターネットが使えないときは、電池式ラジオでこれらの周波数をお聞きください。" data-es="Cuando no hay internet, escucha estas frecuencias de confianza en una radio a pilas.">When the internet is down, tune a battery radio to these trusted frequencies.</p>
           <div class="battery-freq">NHK Radio 1 — AM 594</div>
           <div class="battery-freq">NHK FM Tokyo — 82.5</div>
           <div class="battery-freq">InterFM — 89.7</div>
-          <p class="battery-quote" data-ja="停電しても、電池式ラジオは声を届けます。" data-es="En un apagón, una radio a pilas sigue hablando.">In a blackout, a battery radio still speaks.</p>
+          <p class="battery-quote" data-ja="停電しても、電池式ラジオは声を届け続けます。" data-es="Incluso en un apagón, una radio a pilas sigue hablando.">Even in a blackout, a battery radio still speaks.</p>
         </div>
       </section>
 
@@ -2976,14 +2976,14 @@
         <div class="sec-head">
           <h2 class="sec-title" id="shareTitle" data-ja="📱 SAFEWAY GUARDIAN を共有" data-es="📱 COMPARTIR SAFEWAY GUARDIAN">📱 SHARE SAFEWAY GUARDIAN</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="コードを読み取ると、どのスマホでも SAFEWAY GUARDIAN が開きます。" data-es="Escanea el código para abrir SAFEWAY GUARDIAN en cualquier teléfono.">Scan the code to open SAFEWAY GUARDIAN on any phone.</p>
+          <p class="sec-sub" data-ja="コードを読み取るだけで、どのスマホでも SAFEWAY GUARDIAN が開きます。" data-es="Solo tienes que escanear el código, y SAFEWAY GUARDIAN se abre en cualquier teléfono.">Simply scan the code, and SAFEWAY GUARDIAN opens on any phone.</p>
         </div>
 
         <div class="share-card">
           <img class="share-poster" src="assets/img-01.jpg" alt="SAFEWAY GUARDIAN QR poster — scan for safety. Evacuation, SOS, lifelines, weather. Created by Nick Santiago." data-ja-alt="SAFEWAY GUARDIAN のQRポスター — 読み取って安全に。避難、SOS、ライフライン、天気。作成：Nick Santiago。" data-es-alt="Póster QR de SAFEWAY GUARDIAN — escanea para estar seguro. Evacuación, SOS, servicios cercanos, clima. Creado por Nick Santiago." width="1080" height="1460" loading="lazy" />
-          <p class="share-line" data-ja-html="印刷して、掲示して、共有してください — <span class=&quot;gold&quot;>いつか誰かの助けになるかもしれません。</span>" data-es-html="Imprímelo. Cuélgalo. Compártelo — <span class=&quot;gold&quot;>alguien puede necesitarlo algún día.</span>">Print it. Post it. Share it — <span class="gold">someone may need it one day.</span></p>
+          <p class="share-line" data-ja-html="印刷し、掲示し、広くお届けください — <span class=&quot;gold&quot;>いつか、誰かにとってまさに必要な助けとなるかもしれません。</span>" data-es-html="Imprímelo, exhíbelo y compártelo ampliamente — <span class=&quot;gold&quot;>algún día, puede ser precisamente la ayuda que alguien necesita.</span>">Print it, display it, and share it widely — <span class="gold">one day, it may be precisely the help someone needs.</span></p>
           <a class="btn btn-gold" href="assets/img-02.jpg" download="safeway-guardian-qr.png" data-ja="⬇️ QRポスターをダウンロード" data-es="⬇️ DESCARGAR EL PÓSTER QR">⬇️ DOWNLOAD THE QR POSTER</a>
-          <p class="share-url-label" data-ja="ページのリンク — タップして選択し、コピーしてください：" data-es="Enlace de la página — toca para seleccionar y copiar:">Page link — tap to select, then copy:</p>
+          <p class="share-url-label" data-ja="ページのリンク — タップして選択し、コピーしてご共有ください：" data-es="Enlace de la página — toca para seleccionarlo, luego cópialo y compártelo:">Page link — tap to select it, then copy and share:</p>
           <input class="share-url" type="text" readonly value="https://nickjaimes.github.io/SAFEWAY-GUARDIAN/" onclick="this.select();" aria-label="SAFEWAY GUARDIAN page link — tap to select for copying" />
         </div>
       </section>
@@ -2993,7 +2993,7 @@
         <div class="sec-head">
           <h2 class="sec-title" id="anTitle" data-ja="📊 アナリティクス — このスマホ" data-es="📊 ESTADÍSTICAS — EN ESTE TELÉFONO">📊 ANALYTICS — ON THIS PHONE</h2>
           <div class="sec-rule"></div>
-          <p class="sec-sub" data-ja="この端末での Guardian の利用状況です。" data-es="Cómo usa este dispositivo el Guardian.">How this device uses the Guardian.</p>
+          <p class="sec-sub" data-ja="この端末での Guardian の利用状況を、明確に記録したものです。" data-es="Un registro claro de cómo usa este dispositivo el Guardian.">A clear record of how this device uses the Guardian.</p>
         </div>
 
         <div class="card">
@@ -3007,7 +3007,7 @@
           <div id="anTaps"></div>
         </div>
 
-        <p class="an-note" data-ja="カウントはこのスマホにのみ保存されます。公開ページでは他の訪問者の数は分かりません — この数字は、この端末での利用状況を示しています。" data-es="Los conteos se guardan solo en este teléfono. Una página pública no puede ver a otros visitantes — estos números muestran cómo usa ESTE dispositivo el Guardian.">Counts are kept on this phone only. A public page cannot see other visitors — these numbers show how THIS device uses the Guardian.</p>
+        <p class="an-note" data-ja="カウントはこのスマホにのみ保存されます。公開ページから他の訪問者の数を知ることはできません — この数字は、この端末での利用状況のみを示すものです。" data-es="Los conteos se guardan únicamente en este teléfono. Una página pública no puede ver a otros visitantes — estas cifras muestran cómo usa el Guardian ESTE dispositivo, y solo este dispositivo, y nada más.">These counts are kept on this phone alone. A public page cannot see other visitors — they show how this device, and this device only, uses the Guardian, and nothing more.</p>
 
         <button type="button" class="btn-reset" id="anReset" data-ja="↺ カウントをリセット" data-es="↺ REINICIAR CONTEOS">↺ RESET COUNTS</button>
       </section>
@@ -3469,8 +3469,8 @@
         function noMatch(){
           listening = false;
           vMic.classList.add('off');
-          setStatus("I didn't catch that — please try again", '聞き取れませんでした — もう一度お試しください', 'No entendí — inténtalo de nuevo');
-          speak(sgT("I didn't catch that — please try again", '聞き取れませんでした — もう一度お試しください', 'No entendí — inténtalo de nuevo'));
+          setStatus("I did not quite catch that — please try again", 'うまく聞き取れませんでした — もう一度お試しください', 'No lo entendí bien — inténtalo de nuevo, por favor');
+          speak(sgT("I did not quite catch that — please try again", 'うまく聞き取れませんでした — もう一度お試しください', 'No lo entendí bien — inténtalo de nuevo, por favor'));
           vAgain.classList.add('show');
         }
         function startListening(){
@@ -3488,7 +3488,7 @@
             return;
           }
           vMic.classList.remove('off');
-          setStatus('Listening… say a command', '聞き取り中… コマンドを話してください', 'Escuchando… di un comando');
+          setStatus('Listening… please say a command', '聞き取り中… コマンドをお話しください', 'Escuchando… di un comando, por favor');
           try{
             rec = new SR();
             rec.lang = locale();
@@ -3620,17 +3620,17 @@
             el.hidden = false;
             el.className = 'loc-line';
             el.textContent = sgT(
-              '📍 Showing your area — Guardian found you',
+              '📍 Showing your area — the Guardian has found you',
               '📍 あなたの地域を表示しています — ガーディアンがあなたを見つけました',
-              '📍 Mostrando tu zona — el Guardián te encontró');
+              '📍 Mostrando tu zona — el Guardián te ha encontrado');
             if(placeEl){ placeEl.textContent = sgT('YOUR AREA', 'あなたの地域', 'TU ZONA'); }
           } else if(state === 'off'){
             el.hidden = false;
             el.className = 'loc-line off';
             el.textContent = sgT(
-              '📍 Location is off — showing the home area (Tokyo). The buttons below can still find you when you tap them.',
-              '📍 位置情報はオフです — ホームエリア（東京）を表示しています。下のボタンは、タップすれば現在地から案内できます。',
-              '📍 La ubicación está desactivada — se muestra la zona de casa (Tokio). Los botones de abajo aún parten desde donde estás al tocarlos.');
+              '📍 Location is off — showing the home area (Tokyo). The buttons below will still guide you from where you stand when you tap them.',
+              '📍 位置情報はオフです — ホームエリア（東京）を表示しています。下のボタンは、タップすれば現在地からご案内できます。',
+              '📍 La ubicación está desactivada — se muestra la zona de casa (Tokio). Los botones de abajo aún te guían desde donde estás al tocarlos.');
             if(placeEl){ placeEl.textContent = sgT('TOKYO, JAPAN', '東京、日本', 'TOKIO, JAPÓN'); }
           } else {
             el.hidden = true;
