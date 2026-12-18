@@ -326,6 +326,11 @@
       .tc-home-quiet .tc-checked{ color:#7fb8dd; }
       .tc-home-quiet .tc-preview-btn{ margin-top:12px; }
       .home-tsunami .tc-error .tc-home-title{ color:var(--ink); margin-bottom:8px; }
+      /* Tsunami fold (Founder's order, Dec 19 2026): quiet = one door
+         button; a live warning, an unreadable feed, or the first check
+         still running = the whole section stands open on the home face. */
+      #tsunamiCountdownCard [hidden]{ display:none !important; }
+      #tsunamiDoorBtn{ width:100%; }
       .live-fail{
         display:none;
         background:rgba(229,50,45,.14); border:2px solid var(--red-deep); border-radius:14px;
@@ -926,8 +931,11 @@
       <nav class="home-grid" aria-label="All safety features">
         <button type="button" class="hbtn hbtn-sos" data-target="sos" data-title="🆘 SOS — EMERGENCY" data-title-ja="🆘 SOS — 緊急" data-title-es="🆘 SOS — EMERGENCIA"><span class="tile-ic" aria-hidden="true">🆘</span><span class="tile-lb">SOS</span></button>
         <div id="tsunamiCountdownCard" class="home-tsunami" aria-label="Tsunami countdown">
-          <div id="tsunamiCountdown">
-            <div class="tc-quiet tc-home-quiet"><p class="tc-home-title">🌊 TSUNAMI COUNTDOWN</p><p class="tc-home-line">Checking the official JMA tsunami bulletins…</p></div>
+          <button type="button" class="hbtn tile door c-blue" id="tsunamiDoorBtn" data-room="room-tsunami" data-title="🌊 TSUNAMI COUNTDOWN — OFFICIAL JMA" data-title-ja="🌊 津波カウントダウン — 気象庁公式" data-title-es="🌊 CUENTA ATRÁS DE TSUNAMI — JMA OFICIAL" hidden><span class="tile-ic" aria-hidden="true">🌊</span><span class="tile-lb" data-ja="津波カウントダウン" data-es="CUENTA ATRÁS DE TSUNAMI">TSUNAMI COUNTDOWN</span><span class="door-sub" id="tsunamiDoorSub">No warning now</span></button>
+          <div id="tsunamiHomeSlot">
+            <div id="tsunamiCountdown">
+              <div class="tc-quiet tc-home-quiet"><p class="tc-home-title">🌊 TSUNAMI COUNTDOWN</p><p class="tc-home-line">Checking the official JMA tsunami bulletins…</p></div>
+            </div>
           </div>
         </div>
         <button type="button" class="hbtn tile door c-rose" data-room="room-emergency" data-title="🚨 EMERGENCY" data-title-ja="🚨 緊急" data-title-es="🚨 EMERGENCIA"><span class="tile-ic" aria-hidden="true">🚨</span><span class="tile-lb" data-ja="緊急" data-es="EMERGENCIA">EMERGENCY</span><span class="door-sub" data-ja="避難 · SOSライト＆サイレン · 無事を知らせる" data-es="Evacuación · Luz SOS y sirena · Estoy a salvo">Evacuation · SOS Light &amp; Siren · I'm Safe</span></button>
@@ -1600,6 +1608,12 @@
           };
           var box = document.getElementById('tsunamiCountdown');
           if(!box) return;
+          var doorBtn = document.getElementById('tsunamiDoorBtn');
+          var doorSub = document.getElementById('tsunamiDoorSub');
+          var homeSlot = document.getElementById('tsunamiHomeSlot');
+          /* #tsunamiRoomSlot is NOT looked up here: this script runs
+             before the stash rooms are parsed, so the room is found
+             lazily, at tap time (see the fold wiring below). */
           var liveState = { mode:'loading' };
           var previewOn = false;
           var previewArrival = null;
@@ -1757,6 +1771,28 @@
             return active;
           }
 
+          /* ----- Folding (Founder's order, Dec 19 2026) -----
+             Quiet (the official feed positively reports no warning for
+             the watched coasts): the home face carries ONE door button
+             with the brief live status; tapping it opens the full
+             section as a room. In every other state — a real warning or
+             advisory in effect (counting down, or arrival passed but not
+             yet lifted), the feed unreadable, or the first check still
+             running — the WHOLE section stands open on the home face by
+             itself, no tap needed. The fold follows only the live feed
+             state resolved by poll(); it is never assumed or cached. */
+          function applyFold(){
+            if(!doorBtn || !homeSlot) return;
+            var mode = previewOn ? 'preview' : liveState.mode;
+            var folded = (mode === 'quiet');
+            doorBtn.hidden = !folded;
+            homeSlot.hidden = folded;
+            if(folded && doorSub){
+              doorSub.textContent = sgT('No warning now', '現在、警報・注意報はありません', 'Sin alerta ahora')
+                + (lastChecked ? ' · ' + fmtClockJST(lastChecked) : '');
+            }
+          }
+
           /* ----- Rendering ----- */
           function previewBtnHtml(){
             return '<button type="button" class="tc-preview-btn" data-tc="preview">' + sgT('▶ DRILL PREVIEW — SEE HOW A WARNING WILL LOOK', '▶ 訓練プレビュー — 警報時の表示を見る', '▶ VISTA PREVIA DE PRÁCTICA — VER CÓMO SE VERÁ UNA ALERTA') + '</button>';
@@ -1832,6 +1868,7 @@
                 + '</div>';
             }
             box.innerHTML = html;
+            applyFold();
           }
 
           /* ----- Polling the official feed ----- */
@@ -1864,6 +1901,9 @@
               everOk = true;
               lastChecked = new Date();
               var active = resolveActive(bulletins);
+              /* A real warning breaks through a drill preview at once —
+                 the preview is a sample and must never cover it. */
+              if(active.length && previewOn){ previewOn = false; previewArrival = null; }
               if(!active.length){
                 liveState = { mode:'quiet' };
               } else {
@@ -1886,6 +1926,31 @@
               /* If a later refresh fails, the last official bulletin stays
                  on screen — it is never replaced by a guess. */
             });
+          }
+
+          /* ----- Fold wiring: the door button carries the live box into
+             its room (this listener runs before the overlay's own door
+             handler, which then opens the room around it); when the
+             overlay closes — by ✕ CLOSE or by a go-home tile — the box
+             returns to the home face, where applyFold() decides whether
+             it stands open or folds back behind the button. A drill
+             preview left running in the room ends when the room closes:
+             back on the home face, quiet means the button alone. ----- */
+          if(doorBtn){
+            doorBtn.addEventListener('click', function(){
+              var rs = document.getElementById('tsunamiRoomSlot');
+              if(rs && box.parentNode !== rs) rs.appendChild(box);
+            });
+          }
+          var overlayEl = document.getElementById('overlay');
+          if(overlayEl && window.MutationObserver && homeSlot){
+            new MutationObserver(function(){
+              if(overlayEl.classList.contains('open')) return;
+              if(box.parentNode === homeSlot) return;
+              homeSlot.appendChild(box);
+              if(previewOn){ previewOn = false; previewArrival = null; render(); }
+              else applyFold();
+            }).observe(overlayEl, { attributes:true, attributeFilter:['class'] });
           }
 
           /* ----- Preview control + 1-second ticker ----- */
@@ -3014,6 +3079,15 @@
         <button type="button" class="fb-send" id="fbSend" data-ja="📩 フィードバックを送る" data-es="📩 ENVIAR COMENTARIOS">📩 SEND FEEDBACK</button>
         <p class="fb-honest" data-ja="ボタンはメールアプリを開きます — 送信は、メールアプリで送信を押すまで行われません。" data-es="El botón abre tu aplicación de correo: no se envía nada hasta que pulses enviar allí, con calma.">The button opens your mail app — nothing is sent until you press send there, in your own time.</p>
         <p class="fb-direct" data-ja="または、直接こちらへお寄せください：safewayguardian@gmail.com" data-es="O escríbenos directamente a: safewayguardian@gmail.com">Or write to us directly at: safewayguardian@gmail.com</p>
+      </section>
+
+      <!-- ================= ROOM: TSUNAMI COUNTDOWN =================
+           The live #tsunamiCountdown box itself moves in here when the
+           home door button is tapped (see the countdown script's fold
+           wiring), and moves back to the home face when the room closes —
+           so what the room shows is always the real, live feed state. -->
+      <section id="room-tsunami" class="room-sec" aria-label="Tsunami countdown">
+        <div id="tsunamiRoomSlot"></div>
       </section>
 
     </div><!-- /#stash -->
