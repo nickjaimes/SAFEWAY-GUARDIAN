@@ -450,6 +450,7 @@
       footer .seal{ font-size:14px; color:var(--muted); margin:6px 0 0; line-height:1.5; }
 
       /* ---------- FEEDBACK ---------- */
+      .fb-door{ margin-top:38px; }
       .feedback{
         margin-top:38px;
         background:var(--panel);
@@ -942,29 +943,7 @@
         <p class="home-credit" data-ja-html="作成：<b>Nick Santiago</b> · 緊急時は <b>110</b> / <b>119</b> へ電話" data-es-html="Creado por <b>Nick Santiago</b> · En una emergencia llama al <b>110</b> / <b>119</b>">Created by <b>Nick Santiago</b> · In an emergency call <b>110</b> / <b>119</b></p>
       </div>
 
-      <!-- ================= FEEDBACK ================= -->
-      <section class="feedback" aria-labelledby="fbTitle">
-        <h2 class="fb-title" id="fbTitle" data-ja="💬 あなたの声 — フィードバック" data-es="💬 Tu voz — Comentarios">💬 Your Voice — Feedback</h2>
-        <p class="fb-invite" data-ja="SAFEWAY GUARDIANは、頼りにしてくださる皆さまの声によって育まれます。すべてのメッセージは、創設者ニック・サンティアゴ自身が拝読します。" data-es="SAFEWAY GUARDIAN crece gracias a las voces de quienes confían en él. Cada mensaje lo lee personalmente su fundador, Nick Santiago.">SAFEWAY GUARDIAN grows through the voices of those who rely on it. Every message is read personally by its founder, Nick Santiago.</p>
-        <p class="fb-label" id="fbStarLabel" data-ja="星をタップして、評価をお聞かせください" data-es="Toca una estrella para compartir tu calificación">Tap a star to share your rating</p>
-        <div class="fb-stars" role="group" aria-labelledby="fbStarLabel">
-          <button type="button" class="fb-star" data-star="1" aria-label="1 star / 星1つ / 1 estrella">★</button>
-          <button type="button" class="fb-star" data-star="2" aria-label="2 stars / 星2つ / 2 estrellas">★</button>
-          <button type="button" class="fb-star" data-star="3" aria-label="3 stars / 星3つ / 3 estrellas">★</button>
-          <button type="button" class="fb-star" data-star="4" aria-label="4 stars / 星4つ / 4 estrellas">★</button>
-          <button type="button" class="fb-star" data-star="5" aria-label="5 stars / 星5つ / 5 estrellas">★</button>
-        </div>
-        <p class="fb-thanks" id="fbThanks" hidden data-ja="評価ありがとうございます！" data-es="¡Gracias por tu calificación!">Thank you for your rating!</p>
-        <div class="fb-chips" role="group" aria-label="Topic / トピック / Tema">
-          <button type="button" class="fb-chip" data-topic="love" aria-pressed="false" data-ja="大好きです" data-es="Me encanta">I love it</button>
-          <button type="button" class="fb-chip" data-topic="idea" aria-pressed="false" data-ja="アイデアがあります" data-es="Tengo una idea para ti">An idea for you</button>
-          <button type="button" class="fb-chip" data-topic="bug" aria-pressed="false" data-ja="バグを見つけました" data-es="Encontré un error">I found a bug</button>
-        </div>
-        <textarea class="fb-message" id="fbMessage" rows="5" placeholder="Write your message here…" data-ja-ph="ここにメッセージを書いてください…" data-es-ph="Escribe tu mensaje aquí…"></textarea>
-        <button type="button" class="fb-send" id="fbSend" data-ja="📩 フィードバックを送る" data-es="📩 ENVIAR COMENTARIOS">📩 SEND FEEDBACK</button>
-        <p class="fb-honest" data-ja="ボタンはメールアプリを開きます — 送信は、メールアプリで送信を押すまで行われません。" data-es="El botón abre tu aplicación de correo: no se envía nada hasta que pulses enviar allí, con calma.">The button opens your mail app — nothing is sent until you press send there, in your own time.</p>
-        <p class="fb-direct" data-ja="または、直接こちらへお寄せください：safewayguardian@gmail.com" data-es="O escríbenos directamente a: safewayguardian@gmail.com">Or write to us directly at: safewayguardian@gmail.com</p>
-      </section>
+      <button type="button" class="hbtn tile door c-gold fb-door" data-room="room-feedback" data-title="💬 YOUR VOICE — FEEDBACK" data-title-ja="💬 あなたの声 — フィードバック" data-title-es="💬 TU VOZ — COMENTARIOS"><span class="tile-ic" aria-hidden="true">💬</span><span class="tile-lb" data-ja="あなたの声 — フィードバック" data-es="TU VOZ — COMENTARIOS">YOUR VOICE — FEEDBACK</span><span class="door-sub" data-ja="星 · アイデア · バグ · メッセージ" data-es="Estrellas · Ideas · Errores · Mensaje">Stars · Ideas · Bugs · Message</span></button>
     </main>
 
     <!-- ================= FULL-SCREEN SECTION OVERLAY ================= -->
@@ -3011,6 +2990,30 @@
         <p class="an-note" data-ja="カウントはこのスマホにのみ保存されます。公開ページから他の訪問者の数を知ることはできません — この数字は、この端末での利用状況のみを示すものです。" data-es="Los conteos se guardan únicamente en este teléfono. Una página pública no puede ver a otros visitantes — estas cifras muestran cómo usa el Guardian ESTE dispositivo, y solo este dispositivo, y nada más.">These counts are kept on this phone alone. A public page cannot see other visitors — they show how this device, and this device only, uses the Guardian, and nothing more.</p>
 
         <button type="button" class="btn-reset" id="anReset" data-ja="↺ カウントをリセット" data-es="↺ REINICIAR CONTEOS">↺ RESET COUNTS</button>
+      </section>
+
+      <!-- ================= ROOM: FEEDBACK ================= -->
+      <section id="room-feedback" class="room-sec feedback" aria-labelledby="fbTitle">
+        <h2 class="fb-title" id="fbTitle" data-ja="💬 あなたの声 — フィードバック" data-es="💬 Tu voz — Comentarios">💬 Your Voice — Feedback</h2>
+        <p class="fb-invite" data-ja="SAFEWAY GUARDIANは、頼りにしてくださる皆さまの声によって育まれます。すべてのメッセージは、創設者ニック・サンティアゴ自身が拝読します。" data-es="SAFEWAY GUARDIAN crece gracias a las voces de quienes confían en él. Cada mensaje lo lee personalmente su fundador, Nick Santiago.">SAFEWAY GUARDIAN grows through the voices of those who rely on it. Every message is read personally by its founder, Nick Santiago.</p>
+        <p class="fb-label" id="fbStarLabel" data-ja="星をタップして、評価をお聞かせください" data-es="Toca una estrella para compartir tu calificación">Tap a star to share your rating</p>
+        <div class="fb-stars" role="group" aria-labelledby="fbStarLabel">
+          <button type="button" class="fb-star" data-star="1" aria-label="1 star / 星1つ / 1 estrella">★</button>
+          <button type="button" class="fb-star" data-star="2" aria-label="2 stars / 星2つ / 2 estrellas">★</button>
+          <button type="button" class="fb-star" data-star="3" aria-label="3 stars / 星3つ / 3 estrellas">★</button>
+          <button type="button" class="fb-star" data-star="4" aria-label="4 stars / 星4つ / 4 estrellas">★</button>
+          <button type="button" class="fb-star" data-star="5" aria-label="5 stars / 星5つ / 5 estrellas">★</button>
+        </div>
+        <p class="fb-thanks" id="fbThanks" hidden data-ja="評価ありがとうございます！" data-es="¡Gracias por tu calificación!">Thank you for your rating!</p>
+        <div class="fb-chips" role="group" aria-label="Topic / トピック / Tema">
+          <button type="button" class="fb-chip" data-topic="love" aria-pressed="false" data-ja="大好きです" data-es="Me encanta">I love it</button>
+          <button type="button" class="fb-chip" data-topic="idea" aria-pressed="false" data-ja="アイデアがあります" data-es="Tengo una idea para ti">An idea for you</button>
+          <button type="button" class="fb-chip" data-topic="bug" aria-pressed="false" data-ja="バグを見つけました" data-es="Encontré un error">I found a bug</button>
+        </div>
+        <textarea class="fb-message" id="fbMessage" rows="5" placeholder="Write your message here…" data-ja-ph="ここにメッセージを書いてください…" data-es-ph="Escribe tu mensaje aquí…"></textarea>
+        <button type="button" class="fb-send" id="fbSend" data-ja="📩 フィードバックを送る" data-es="📩 ENVIAR COMENTARIOS">📩 SEND FEEDBACK</button>
+        <p class="fb-honest" data-ja="ボタンはメールアプリを開きます — 送信は、メールアプリで送信を押すまで行われません。" data-es="El botón abre tu aplicación de correo: no se envía nada hasta que pulses enviar allí, con calma.">The button opens your mail app — nothing is sent until you press send there, in your own time.</p>
+        <p class="fb-direct" data-ja="または、直接こちらへお寄せください：safewayguardian@gmail.com" data-es="O escríbenos directamente a: safewayguardian@gmail.com">Or write to us directly at: safewayguardian@gmail.com</p>
       </section>
 
     </div><!-- /#stash -->
