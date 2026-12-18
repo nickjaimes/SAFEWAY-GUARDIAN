@@ -521,6 +521,93 @@
       .fb-honest{ font-size:18px; color:var(--muted); margin:14px 0 0; line-height:1.55; }
       .fb-direct{ font-size:19px; font-weight:800; color:var(--gold-bright); margin:8px 0 0; overflow-wrap:anywhere; }
 
+
+      /* ---------- SG DIGITAL GUARD ---------- */
+      .dg-door{ margin-top:14px; }
+      .digital-guard{
+        margin-top:38px;
+        background:var(--panel);
+        border:3px solid var(--gold);
+        border-radius:16px;
+        padding:24px 20px 26px;
+        text-align:left;
+      }
+      .dg-title{
+        font-size:clamp(27px, 6.5vw, 34px);
+        font-weight:900; line-height:1.15; margin:0 0 12px;
+        overflow-wrap:anywhere;
+      }
+      .dg-invite{ font-size:20px; color:var(--ink); margin:0 0 16px; line-height:1.5; }
+      .dg-label{ font-size:19px; font-weight:800; color:var(--gold-bright); margin:18px 0 8px; }
+      .dg-input{
+        display:block; width:100%;
+        min-height:64px; padding:14px 16px;
+        font-family:inherit; font-size:20px; line-height:1.5;
+        color:var(--ink); background:var(--bg-soft);
+        border:2px solid var(--line); border-radius:12px;
+        resize:vertical;
+      }
+      .dg-input::placeholder{ color:#8f8c82; }
+      .dg-check{
+        display:flex; align-items:center; justify-content:center;
+        width:100%; min-height:56px;
+        margin-top:12px; padding:14px 22px;
+        background:linear-gradient(180deg, #ffd94d, #f2b705 55%, #d99e04);
+        border:2px solid var(--gold-deep); border-radius:12px;
+        color:#1c1400;
+        font-family:inherit; font-size:24px; font-weight:900;
+        cursor:pointer; max-width:100%; overflow-wrap:anywhere;
+        -webkit-tap-highlight-color:transparent;
+      }
+      .dg-result{
+        margin-top:18px; border-radius:16px; padding:20px;
+        border:3px solid var(--line); background:var(--panel-2);
+      }
+      .dg-result[hidden]{ display:none; }
+      .dg-result.dg-danger{ background:var(--red); border-color:#ffb3ae; color:#fff; text-align:center; }
+      .dg-result.dg-caution{ background:#4a3200; border-color:#e8a33c; color:#ffe9b8; }
+      .dg-result.dg-clear{ background:#0f3d24; border-color:var(--green); color:#d9ffe9; }
+      .dg-verdict{ font-size:clamp(27px, 7vw, 38px); font-weight:900; line-height:1.2; margin:0; overflow-wrap:anywhere; }
+      .dg-dest{ font-size:18px; font-weight:700; margin:10px 0 0; overflow-wrap:anywhere; opacity:.92; }
+      .dg-reasons{ margin:14px 0 0; padding:0; list-style:none; text-align:left; }
+      .dg-reasons li{ font-size:20px; font-weight:700; line-height:1.45; margin:8px 0; }
+      .dg-honest-line{ font-size:18px; margin:14px 0 0; line-height:1.55; }
+      .dg-actions{ display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+      .dg-act{
+        flex:1 1 200px; min-height:56px; padding:12px 16px;
+        font-family:inherit; font-size:21px; font-weight:900;
+        border-radius:12px; cursor:pointer;
+        border:2px solid var(--line); background:var(--panel-2); color:var(--ink);
+        -webkit-tap-highlight-color:transparent;
+      }
+      .dg-drill{
+        margin-top:18px; position:relative; overflow:hidden;
+        background:var(--red); color:#fff;
+        border:4px solid #ffb3ae; border-radius:16px;
+        padding:0 20px 20px; text-align:center;
+      }
+      .dg-drill[hidden]{ display:none; }
+      .dg-drill-band{
+        margin:0 -20px 14px; padding:10px 12px;
+        background:repeating-linear-gradient(45deg, #b98a00 0 18px, #191204 18px 36px);
+        color:#fff; font-size:19px; font-weight:900; letter-spacing:1px; line-height:1.3;
+        text-shadow:0 1px 3px rgba(0,0,0,.8);
+      }
+      .dg-drill-close{
+        margin-top:16px; min-height:54px; padding:10px 26px;
+        font-family:inherit; font-size:21px; font-weight:900;
+        border-radius:12px; border:2px solid #fff;
+        background:transparent; color:#fff; cursor:pointer;
+      }
+      .dg-doors{ display:grid; gap:12px; margin-top:14px; }
+      .dg-door-link{
+        display:flex; align-items:center; justify-content:center;
+        min-height:60px; padding:14px 18px;
+        border-radius:12px; border:2px solid var(--gold-deep);
+        background:var(--panel-2); color:var(--gold-bright);
+        font-size:22px; font-weight:900; text-decoration:none; text-align:center;
+      }
+      .dg-standing{ font-size:18px; color:var(--muted); margin:18px 0 0; line-height:1.55; }
       /* ---------- SHARE / QR ---------- */
       .share-card{
         background:var(--panel);
@@ -952,6 +1039,7 @@
       </div>
 
       <button type="button" class="hbtn tile door c-gold fb-door" data-room="room-feedback" data-title="💬 YOUR VOICE — FEEDBACK" data-title-ja="💬 あなたの声 — フィードバック" data-title-es="💬 TU VOZ — COMENTARIOS"><span class="tile-ic" aria-hidden="true">💬</span><span class="tile-lb" data-ja="あなたの声 — フィードバック" data-es="TU VOZ — COMENTARIOS">YOUR VOICE — FEEDBACK</span><span class="door-sub" data-ja="星 · アイデア · バグ · メッセージ" data-es="Estrellas · Ideas · Errores · Mensaje">Stars · Ideas · Bugs · Message</span></button>
+      <button type="button" class="hbtn tile door c-purple dg-door" data-room="room-digital-guard" data-title="🛡️ SG DIGITAL GUARD" data-title-ja="🛡️ SG デジタルガード" data-title-es="🛡️ SG GUARDIA DIGITAL"><span class="tile-ic" aria-hidden="true">🛡️</span><span class="tile-lb" data-ja="SG デジタルガード" data-es="SG GUARDIA DIGITAL">SG DIGITAL GUARD</span><span class="door-sub" data-ja="危険なサイト · 詐欺 · マルウェア" data-es="Sitios peligrosos · Estafas · Malware">Dangerous Sites · Scams · Malware</span></button>
     </main>
 
     <!-- ================= FULL-SCREEN SECTION OVERLAY ================= -->
@@ -3081,6 +3169,37 @@
         <p class="fb-direct" data-ja="または、直接こちらへお寄せください：safewayguardian@gmail.com" data-es="O escríbenos directamente a: safewayguardian@gmail.com">Or write to us directly at: safewayguardian@gmail.com</p>
       </section>
 
+      <!-- ================= ROOM: SG DIGITAL GUARD ================= -->
+      <section id="room-digital-guard" class="room-sec digital-guard" aria-labelledby="dgTitle">
+        <h2 class="dg-title" id="dgTitle" data-ja="🛡️ SG デジタルガード" data-es="🛡️ SG Guardia Digital">🛡️ SG Digital Guard</h2>
+        <p class="dg-invite" data-ja="ガーディアンはデジタルの道も見守ります。リンクを開く前に、ここに貼ってください。QRコードが表示した文字もチェックできます。ガードは危険のサインをこの端末の中で読み、正直に伝えます：止まってください、注意してください、あるいは危険のサインは見つかりませんでした。" data-es="El Guardián también vigila el camino digital. Pega un enlace aquí antes de abrirlo, o las palabras que te dio un código QR. El Guardia lee las señales de peligro en este dispositivo y te lo dice con honestidad: detente, ten cuidado, o no se encontraron señales de peligro.">The Guardian also watches the digital road. Paste a link here before you open it — or the words a QR code gave you. The Guard reads the danger signs on this device and tells you plainly: stop, be careful, or no danger signs found.</p>
+        <p class="dg-label" id="dgLinkLabel" data-ja="🔗 リンクをチェック" data-es="🔗 Revisar un enlace">🔗 CHECK A LINK</p>
+        <textarea class="dg-input" id="dgLink" rows="2" placeholder="Paste the link here…" data-ja-ph="ここにリンクを貼ってください…" data-es-ph="Pega el enlace aquí…"></textarea>
+        <button type="button" class="dg-check" id="dgCheck" data-ja="🛡️ チェックする" data-es="🛡️ REVISAR">🛡️ CHECK</button>
+        <p class="dg-label" id="dgQrLabel" data-ja="▦ QRコードをチェック" data-es="▦ Revisar un código QR">▦ CHECK A QR CODE</p>
+        <textarea class="dg-input" id="dgQr" rows="2" placeholder="Paste what the QR code gave you…" data-ja-ph="QRコードが表示した文字を貼ってください…" data-es-ph="Pega lo que te dio el código QR…"></textarea>
+        <button type="button" class="dg-check" id="dgCheckQr" data-ja="🛡️ QRをチェックする" data-es="🛡️ REVISAR EL QR">🛡️ CHECK THE QR WORDS</button>
+        <div class="dg-result" id="dgResult" hidden></div>
+        <div class="dg-drill" id="dgDrill" hidden>
+          <div class="dg-drill-band">DRILL · 訓練 · DRILL · 訓練 · DRILL</div>
+          <p class="dg-verdict" data-ja="🛑 止まってください — このサイトは危険です" data-es="🛑 DETENTE — ESTE SITIO ES PELIGROSO">🛑 STOP — THIS SITE IS DANGEROUS</p>
+          <p class="dg-honest-line" data-ja="これは訓練です。本物の警報はこの姿で現れ、理由も一緒に表示されます：偽の名前、数字だけの住所、危険なダウンロード。" data-es="Esto es una práctica. Una alarma real se verá así, con sus razones: un nombre falso, una dirección de solo números, una descarga peligrosa.">This is a drill. A real alarm will look like this, with its reasons: a fake name, a numbers-only address, a dangerous download.</p>
+          <button type="button" class="dg-drill-close" id="dgDrillClose" data-ja="✕ 訓練を閉じる" data-es="✕ CERRAR LA PRÁCTICA">✕ CLOSE DRILL</button>
+        </div>
+        <div class="dg-actions">
+          <button type="button" class="dg-act" id="dgSpeak" data-ja="🔊 警告を読み上げる" data-es="🔊 Escuchar el aviso">🔊 SPEAK THE WARNING</button>
+          <button type="button" class="dg-act" id="dgDrillBtn" data-ja="▶ 訓練プレビュー" data-es="▶ Vista previa de práctica">▶ DRILL PREVIEW</button>
+        </div>
+        <p class="dg-label" data-ja="仲間のドア" data-es="Puertas aliadas">FRIENDS ON THIS ROAD</p>
+        <div class="dg-doors">
+          <a class="dg-door-link" href="https://nickjaimes.github.io/SG-IPAD-FLEET/sg-cyber-shield-x/" target="_blank" rel="noopener">SG CYBER SHIELD X</a>
+          <a class="dg-door-link" href="https://nickjaimes.github.io/SG-IPAD-FLEET/sg-digital-frontline/" target="_blank" rel="noopener">SG DIGITAL FRONTLINE</a>
+          <a class="dg-door-link" href="https://nickjaimes.github.io/SG-IPAD-FLEET/sg-code/" target="_blank" rel="noopener">SG CODE</a>
+          <a class="dg-door-link" href="https://nickjaimes.github.io/SG-IPAD-FLEET/sg-web-browser/" target="_blank" rel="noopener">SG WEB BROWSER</a>
+        </div>
+        <p class="dg-standing" data-ja="正直な立ち位置：このガードは、危険のサインをあなたの端末の中だけで読みます。ほかのブラウザで開いたページを見張ることはできません。リストはこのページの中にあります — 貼った内容はどこにも送られません。" data-es="La verdad, con honestidad: este guardia lee las señales de peligro solo en tu dispositivo. No puede vigilar las páginas que abras en otros navegadores. Sus listas viven en esta página: nada de lo que pegues se envía a ningún lado.">The honest standing: this Guard reads danger signs on your device alone. It cannot watch pages you open inside other browsers. Its lists live in this page — nothing you paste is sent anywhere.</p>
+      </section>
+
       <!-- ================= ROOM: TSUNAMI COUNTDOWN =================
            The live #tsunamiCountdown box itself moves in here when the
            home door button is tapped (see the countdown script's fold
@@ -3122,6 +3241,7 @@
           ['room-live', '🌦️ Live Info Room', '🌦️ ライブ情報ルーム', '🌦️ Sala de Información en Vivo'],
           ['room-kit', '🧰 My Kit Room', '🧰 マイキットルーム', '🧰 Sala Mi Equipo'],
           ['room-nav', '🧭 Navigation Room', '🧭 ナビゲーションルーム', '🧭 Sala de Navegación'],
+          ['room-digital-guard', '🛡️ Digital Guard Room', '🛡️ デジタルガード・ルーム', '🛡️ Sala de Guardia Digital'],
           ['gonav', '🧭 Go Somewhere (A → B)', '🧭 行き先ナビ（A地点→B地点）', '🧭 Ir a un lugar (A → B)']
         ];
         var mem = null;
@@ -3831,6 +3951,253 @@
           a.click();
           document.body.removeChild(a);
         });
+      })();
+    </script>
+
+    <!-- ================= SG DIGITAL GUARD — ON-DEVICE LINK CHECKER ================= -->
+    <script>
+      (function(){
+        var dgLink = document.getElementById('dgLink');
+        var dgQr = document.getElementById('dgQr');
+        var dgResult = document.getElementById('dgResult');
+        var dgDrill = document.getElementById('dgDrill');
+        if(!dgLink || !dgResult) return;
+
+        var DG_SHORTENERS = ['bit.ly','tinyurl.com','t.co','goo.gl','is.gd','rb.gy','cutt.ly','s.id','shorturl.at','tiny.cc','ow.ly','buff.ly'];
+        var DG_PRESSURE = ['verify','login','signin','secure','account','update','suspended','unlock','confirm','password','payment','billing','wallet'];
+        var DG_DOWNLOADS = ['.apk','.exe','.dmg','.zip','.scr','.msi','.bat','.jar'];
+        var DG_BRANDS = [
+          { key:'amazon', disp:'Amazon', domains:['amazon.co.jp','amazon.com'] },
+          { key:'apple', disp:'Apple', domains:['apple.com'] },
+          { key:'google', disp:'Google', domains:['google.com'] },
+          { key:'microsoft', disp:'Microsoft', domains:['microsoft.com'] },
+          { key:'paypal', disp:'PayPal', domains:['paypal.com'] },
+          { key:'facebook', disp:'Facebook', domains:['facebook.com'] },
+          { key:'instagram', disp:'Instagram', domains:['instagram.com'] },
+          { key:'netflix', disp:'Netflix', domains:['netflix.com'] },
+          { key:'line', disp:'LINE', domains:['line.me'] },
+          { key:'rakuten', disp:'Rakuten', domains:['rakuten.co.jp'] },
+          { key:'yahoo', disp:'Yahoo! JAPAN', domains:['yahoo.co.jp','yahoo.com'] },
+          { key:'mercari', disp:'Mercari', domains:['mercari.com'] },
+          { key:'docomo', disp:'docomo', domains:['docomo.ne.jp'] },
+          { key:'softbank', disp:'SoftBank', domains:['softbank.jp'] },
+          { key:'mizuho', disp:'Mizuho Bank', domains:['mizuhobank.co.jp'] },
+          { key:'mufg', disp:'MUFG', domains:['bk.mufg.jp','mufg.jp'] },
+          { key:'smbc', disp:'SMBC', domains:['smbc.co.jp'] },
+          { key:'yucho', disp:'Japan Post Bank', domains:['jp-bank.japanpost.jp'] },
+          { key:'japanpost', disp:'Japan Post', domains:['post.japanpost.jp','japanpost.jp'] },
+          { key:'sagawa', disp:'Sagawa Express', domains:['sagawa-exp.co.jp'] },
+          { key:'yamato', disp:'Yamato Transport', domains:['kuronekoyamato.co.jp','yamato-hd.co.jp'] },
+          { key:'nta', disp:'National Tax Agency', domains:['nta.go.jp'] }
+        ];
+        var DG_EXTRA_REAL = ['youtube.com','wikipedia.org','nhk.or.jp','jma.go.jp','tenki.jp','github.com','linkedin.com','muse.ai','nickjaimes.github.io'];
+        var DG_REASONS = {
+          at: ['The @ trick — everything before the @ is a mask; the real site hides after it.', '「@」の罠 — @より前は偽の飾りで、本当のサイトは @ の後ろに隠れています。', 'El truco de la @: todo lo que va antes de la @ es una máscara; el sitio real se esconde después.'],
+          ip: ['The address is a bare number (an IP address), not a real site name.', '住所が名前ではなく、数字だけ（IPアドレス）です。', 'La dirección es solo un número (una dirección IP), no el nombre de un sitio real.'],
+          punycode: ['Disguised letters (punycode) — often used to imitate famous names.', '変装した文字（ピュニコード）— 有名な名前の偽物によく使われます。', 'Letras disfrazadas (punycode): se usan mucho para imitar nombres famosos.'],
+          lookalike: ['It wears the name "{brand}" but the real address is different — a classic fake.', '『{brand}』の名前をかたっていますが、本当の住所が違います — 典型的な偽物です。', 'Usa el nombre de «{brand}», pero la dirección real es otra: un clásico engaño.'],
+          download: ['The link ends in a download file (.apk / .exe / .dmg / .zip / .scr) — a common way malware travels.', 'リンクの先がダウンロードファイル（.apk / .exe / .dmg / .zip / .scr）です — マルウェアのよくある運び方です。', 'El enlace termina en un archivo de descarga (.apk / .exe / .dmg / .zip / .scr): una forma común de propagar malware.'],
+          pressure: ['It pushes words like login / verify / account on a name the Guard does not know — the pressure trick.', 'ガードの知らない名前で「ログイン／確認／アカウント」と急がせます — 焦らせる罠です。', 'Presiona con palabras como entrar / verificar / cuenta en un nombre que el Guardia no conoce: el truco de la prisa.'],
+          http: ['Not encrypted (no https) where the page asks you to log in, pay, or trust it.', 'ログインや支払いを求める場面なのに、暗号化されていません（https ではありません）。', 'Sin cifrado (no es https) donde la página te pide entrar, pagar o confiar.'],
+          shortener: ['A shortener hides the real destination.', '短縮リンクは本当の行き先を隠します。', 'Un acortador esconde el destino real.'],
+          subdomains: ['A long chain of names before the real address — fakes hide this way.', '本当の住所の前に名前が長く連なっています — 偽物の隠れ方です。', 'Una larga cadena de nombres antes de la dirección real: así se esconden los falsos.'],
+          toolong: ['An unusually long link — real services keep them shorter.', '異常に長いリンクです — 本物のサービスはもっと短くします。', 'Un enlace inusualmente largo: los servicios reales los hacen más cortos.']
+        };
+
+        function dgT(en, ja, es){ return window.sgT ? window.sgT(en, ja, es) : en; }
+        function dgHostIs(host, domain){ return host === domain || host.slice(-(domain.length + 1)) === '.' + domain; }
+        function dgIsReal(host){
+          var i, j;
+          for(i = 0; i < DG_BRANDS.length; i++){
+            for(j = 0; j < DG_BRANDS[i].domains.length; j++){
+              if(dgHostIs(host, DG_BRANDS[i].domains[j])) return true;
+            }
+          }
+          for(i = 0; i < DG_EXTRA_REAL.length; i++){
+            if(dgHostIs(host, DG_EXTRA_REAL[i])) return true;
+          }
+          return false;
+        }
+        function dgLevenshtein(a, b){
+          var i, j, row = [], prev, tmp;
+          for(j = 0; j <= b.length; j++) row[j] = j;
+          for(i = 1; i <= a.length; i++){
+            prev = row[0]; row[0] = i;
+            for(j = 1; j <= b.length; j++){
+              tmp = row[j];
+              row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+              prev = tmp;
+            }
+          }
+          return row[b.length];
+        }
+        function dgLeet(s){
+          return s.replace(/0/g, 'o').replace(/1/g, 'l').replace(/3/g, 'e').replace(/5/g, 's').replace(/7/g, 't').replace(/@/g, 'a');
+        }
+        function dgAnalyze(raw){
+          var s = (raw || '').replace(/^\s+|\s+$/g, '');
+          if(!s) return null;
+          var dangers = [], cautions = [];
+          var scheme = null, rest = s;
+          var m = s.match(/^([a-z][a-z0-9+.-]*):\/\//i);
+          if(m){ scheme = m[1].toLowerCase(); rest = s.slice(m[0].length); }
+          var hostPart = rest.split(/[/?#]/)[0];
+          var tail = rest.slice(hostPart.length);
+          var atIdx = hostPart.lastIndexOf('@');
+          var hostPort = atIdx >= 0 ? hostPart.slice(atIdx + 1) : hostPart;
+          var host = hostPort.split(':')[0].toLowerCase().replace(/\.$/, '');
+          var isIP = /^\d{1,3}(\.\d{1,3}){3}$/.test(host);
+          if(!host || (host.indexOf('.') === -1 && !isIP)){
+            return { notLink:true };
+          }
+          var i, j;
+          if(atIdx >= 0){ dangers.push({ key:'at' }); }
+          if(isIP){ dangers.push({ key:'ip' }); }
+          if(host.indexOf('xn--') !== -1){ dangers.push({ key:'punycode' }); }
+          for(i = 0; i < DG_SHORTENERS.length; i++){
+            if(dgHostIs(host, DG_SHORTENERS[i])){ cautions.push({ key:'shortener' }); break; }
+          }
+          var real = dgIsReal(host);
+          var lowTail = tail.toLowerCase();
+          var pathOnly = lowTail.split(/[?#]/)[0];
+          for(i = 0; i < DG_DOWNLOADS.length; i++){
+            if(pathOnly.slice(-DG_DOWNLOADS[i].length) === DG_DOWNLOADS[i]){ dangers.push({ key:'download' }); break; }
+          }
+          if(!isIP){
+            var labels = host.split('.');
+            var tokens = [];
+            for(i = 0; i < labels.length - 1; i++){
+              var parts = labels[i].split('-');
+              for(j = 0; j < parts.length; j++){ if(parts[j]) tokens.push(parts[j]); }
+            }
+            if(!real){
+              for(i = 0; i < DG_BRANDS.length; i++){
+                var bk = DG_BRANDS[i].key;
+                var hit = false;
+                for(j = 0; j < tokens.length; j++){
+                  var tok = dgLeet(tokens[j]);
+                  if(tok === bk){ hit = true; break; }
+                  if(tok.length >= 4 && bk.length >= 5){
+                    var d = dgLevenshtein(tok, bk);
+                    if(d > 0 && d <= (bk.length >= 6 ? 2 : 1)){ hit = true; break; }
+                  }
+                }
+                if(hit){ dangers.push({ key:'lookalike', brand:DG_BRANDS[i].disp }); break; }
+              }
+            }
+            var dotCount = (host.match(/\./g) || []).length;
+            if(dotCount >= 4){ cautions.push({ key:'subdomains' }); }
+          }
+          var pressureHit = false;
+          for(i = 0; i < DG_PRESSURE.length; i++){
+            if(lowTail.indexOf(DG_PRESSURE[i]) !== -1){ pressureHit = true; break; }
+          }
+          if(pressureHit && !real){ dangers.push({ key:'pressure' }); }
+          if(scheme === 'http'){
+            if(pressureHit){ dangers.push({ key:'http' }); }
+            else { cautions.push({ key:'http' }); }
+          }
+          if(s.length > 120){ cautions.push({ key:'toolong' }); }
+          var status = dangers.length ? 'danger' : (cautions.length ? 'careful' : 'safe');
+          return { status:status, host:host, dangers:dangers, cautions:cautions };
+        }
+
+        var dgLast = null;
+        function dgReasonText(r){
+          var t = DG_REASONS[r.key];
+          if(!t) return '';
+          var s = dgT(t[0], t[1], t[2]);
+          if(r.brand) s = s.replace('{brand}', r.brand);
+          return s;
+        }
+        function dgRender(){
+          dgResult.innerHTML = '';
+          if(!dgLast){ dgResult.hidden = true; return; }
+          dgResult.hidden = false;
+          if(dgLast.notLink){
+            dgResult.className = 'dg-result dg-caution';
+            var np = document.createElement('p');
+            np.className = 'dg-verdict';
+            np.style.fontSize = '22px';
+            np.textContent = dgT('That does not look like a link yet — paste the full address from the message.', 'リンクの形になっていません — メッセージの住所をそのまま貼ってください。', 'Eso aún no parece un enlace: pega la dirección completa del mensaje.');
+            dgResult.appendChild(np);
+            return;
+          }
+          var head = document.createElement('p');
+          head.className = 'dg-verdict';
+          if(dgLast.status === 'danger'){
+            dgResult.className = 'dg-result dg-danger';
+            head.textContent = dgT('🛑 STOP — THIS SITE IS DANGEROUS', '🛑 止まってください — このサイトは危険です', '🛑 DETENTE — ESTE SITIO ES PELIGROSO');
+          } else if(dgLast.status === 'careful'){
+            dgResult.className = 'dg-result dg-caution';
+            head.textContent = dgT('🟡 BE CAREFUL', '🟡 注意してください', '🟡 TEN CUIDADO');
+          } else {
+            dgResult.className = 'dg-result dg-clear';
+            head.textContent = dgT('🟢 NO DANGER SIGNS FOUND', '🟢 危険のサインは見つかりませんでした', '🟢 NO SE ENCONTRARON SEÑALES DE PELIGRO');
+          }
+          dgResult.appendChild(head);
+          var dest = document.createElement('p');
+          dest.className = 'dg-dest';
+          dest.textContent = dgT('Real destination: ', '本当の行き先：', 'Destino real: ') + dgLast.host;
+          dgResult.appendChild(dest);
+          var all = dgLast.dangers.concat(dgLast.cautions);
+          if(all.length){
+            var ul = document.createElement('ul');
+            ul.className = 'dg-reasons';
+            for(var i = 0; i < all.length; i++){
+              var li = document.createElement('li');
+              li.textContent = (i < dgLast.dangers.length ? '⛔ ' : '⚠️ ') + dgReasonText(all[i]);
+              ul.appendChild(li);
+            }
+            dgResult.appendChild(ul);
+          }
+          if(dgLast.status === 'danger'){
+            var advice = document.createElement('p');
+            advice.className = 'dg-honest-line';
+            advice.textContent = dgT('Do not open it. Do not type passwords, codes or card numbers. Go to the real service yourself, through its official app.', '開かないでください。パスワード・認証コード・カード番号を入力しないでください。本物のサービスには、公式アプリから自分で行きましょう。', 'No lo abras. No escribas contraseñas, códigos ni números de tarjeta. Ve tú mismo al servicio real, desde su aplicación oficial.');
+            dgResult.appendChild(advice);
+          }
+          if(dgLast.status === 'safe'){
+            var honest = document.createElement('p');
+            honest.className = 'dg-honest-line';
+            honest.textContent = dgT('No danger signs found. Stay careful — no checker can promise a site is safe.', '危険のサインは見つかりませんでした。それでも油断は禁物です — 安全を約束できるチェッカーは存在しません。', 'No se encontraron señales de peligro. Sigue con cuidado: ningún verificador puede prometer que un sitio es seguro.');
+            dgResult.appendChild(honest);
+          }
+        }
+        function dgRun(raw){
+          dgLast = dgAnalyze(raw);
+          dgRender();
+          if(dgLast){ dgResult.scrollIntoView({ block:'nearest' }); }
+        }
+        document.getElementById('dgCheck').addEventListener('click', function(){ dgRun(dgLink.value); });
+        document.getElementById('dgCheckQr').addEventListener('click', function(){ dgRun(dgQr.value); });
+        document.getElementById('dgDrillBtn').addEventListener('click', function(){
+          dgDrill.hidden = false;
+          dgDrill.scrollIntoView({ block:'nearest' });
+        });
+        document.getElementById('dgDrillClose').addEventListener('click', function(){ dgDrill.hidden = true; });
+        document.getElementById('dgSpeak').addEventListener('click', function(){
+          try{
+            if(!('speechSynthesis' in window)) return;
+            var text = '';
+            if(!dgDrill.hidden){
+              text = dgT('Drill. Stop — this site is dangerous.', '訓練です。止まってください — このサイトは危険です。', 'Práctica. Detente: este sitio es peligroso.');
+            } else if(dgLast && !dgLast.notLink){
+              if(dgLast.status === 'danger') text = dgT('Stop — this site is dangerous.', '止まってください — このサイトは危険です。', 'Detente: este sitio es peligroso.');
+              else if(dgLast.status === 'careful') text = dgT('Be careful. This link carries warning signs.', '注意してください。このリンクには警告のサインがあります。', 'Ten cuidado. Este enlace tiene señales de aviso.');
+              else text = dgT('No danger signs found. Stay careful — no checker can promise a site is safe.', '危険のサインは見つかりませんでした。それでも油断は禁物です — 安全を約束できるチェッカーは存在しません。', 'No se encontraron señales de peligro. Sigue con cuidado: ningún verificador puede prometer que un sitio es seguro.');
+              var all = dgLast.dangers.concat(dgLast.cautions);
+              for(var i = 0; i < all.length && i < 3; i++){ text += ' ' + dgReasonText(all[i]); }
+            } else {
+              text = dgT('First paste a link and press Check, and the Guard will read its verdict aloud.', 'まずリンクを貼って「チェックする」を押してください。判定をガードが読み上げます。', 'Primero pega un enlace y pulsa Revisar, y el Guardia leerá su veredicto en voz alta.');
+            }
+            window.speechSynthesis.cancel();
+            var u = new SpeechSynthesisUtterance(text);
+            u.lang = window.SG_LANG === 'ja' ? 'ja-JP' : (window.SG_LANG === 'es' ? 'es-ES' : 'en-US');
+            window.speechSynthesis.speak(u);
+          }catch(e){}
+        });
+        document.addEventListener('sg-lang', function(){ dgRender(); });
       })();
     </script>
 
